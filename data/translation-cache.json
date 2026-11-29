@@ -668,8 +668,28 @@
     "8d7f3df9a9daf4c9be16ba6c028d83d1288f6d14af41d8e55bb736ad8c3167df": {
       "text": "将旧的安卓手机变成可定制的桌面面板和触摸控制面板，适用于 Windows、Linux 和 macOS。提供 124 个小部件和 30 个模板，用于系统统计、AI 编程、媒体和自动化，支持 13 种语言。USB 或配对的 Wi-Fi。无需云端。",
       "at": "2026-11-27T02:24:08.516Z"
+    },
+    "b2948c1c62c4c260d09308ba0f073f271056751ed0d48e1b30a306f071982160": {
+      "text": "VIctory（Xbox Series兼容层）针对NVIDIA RTX显卡进行了优化：Series X在2560x1440分辨率下使用DLSS，在RTX 5070上约26-30 fps，DLSS帧生成2x-6x，F1设置菜单和F3统计面板，开阔水域无暗块。基于多个代码仓库合并而成。不包含游戏文件或NVIDIA文件。",
+      "at": "2026-11-29T02:18:30.995Z"
+    },
+    "7f9aed32f8f45481d16f56ad3b839c0e1fa7faa6adfe809c28639e1b91970583": {
+      "text": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。",
+      "at": "2026-11-29T02:18:31.959Z"
+    },
+    "10bf0cd4a099dcaf640d1c56621519eab4e2fff01f1185b66363cd7923046b85": {
+      "text": "聊天演示",
+      "at": "2026-11-29T02:18:32.611Z"
+    },
+    "e1e068acbdeec4724c38924077e34d60793a8ff4d6d03506fa9afacfdacba64b": {
+      "text": "MR Office — 最接近 Microsoft Office 的 AI 办公套件开源编辑器：在浏览器中处理文档、电子表格、演示文稿、PDF 和代码。每个编辑器中的 Copilot 都会与您一起编辑真正的 Word、Excel 和 PowerPoint 文件；MCP 服务器让 Claude、ChatGPT、Cursor 和 Codex 创建和编辑这些文件；只需一行代码即可将其嵌入您的应用程序。",
+      "at": "2026-11-29T02:18:33.615Z"
+    },
+    "7dab0f8b039c0498036e91588bc0680465562ba58bccf14a9bd3868180b1706b": {
+      "text": "免费的 Claude 技能：使用 three.js + Remotion 制作爆款动画短片（3D 世界中的 2D 角色）",
+      "at": "2026-11-29T02:18:34.324Z"
     }
   },
-  "day": "2026-11-28",
-  "used": 0
+  "day": "2026-11-29",
+  "used": 875
 }
