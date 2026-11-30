@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T02:18:28.626Z",
-  "lastAttemptAt": "2026-11-29T02:18:28.626Z",
+  "updatedAt": "2026-11-30T02:26:35.162Z",
+  "lastAttemptAt": "2026-11-30T02:26:35.162Z",
   "items": [
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0",
@@ -55,7 +55,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7094,
+      "stars": 9542,
       "language": "Rust",
       "titleZh": "trustno1-coder/VIctory-NVIDIA",
       "descriptionZh": "VIctory（Xbox Series兼容层）针对NVIDIA RTX显卡进行了优化：Series X在2560x1440分辨率下使用DLSS，在RTX 5070上约26-30 fps，DLSS帧生成2x-6x，F1设置菜单和F3统计面板，开阔水域无暗块。基于多个代码仓库合并而成。不包含游戏文件或NVIDIA文件。"
@@ -164,7 +164,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14177,
+      "stars": 14410,
       "language": "Rust",
       "titleZh": "Marvisak/VIctory",
       "descriptionZh": "尝试在PC上运行《GTA VI》"
@@ -232,7 +232,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7333,
+      "stars": 7695,
       "language": "JavaScript",
       "titleZh": "4lwayz/portwatch-vi",
       "descriptionZh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。"
@@ -274,7 +274,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8811,
+      "stars": 8878,
       "language": "Rust",
       "titleZh": "xcl-dev/xcl",
       "descriptionZh": "适用于 Windows 的 Xbox Series 兼容层——以原生方式运行主机游戏代码，重新实现主机系统库并重新编译 RDNA2 着色器为 DXIL"
@@ -397,7 +397,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11164,
+      "stars": 11599,
       "language": "Rust",
       "titleZh": "erkamyaman/rust-anything",
       "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行比对。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。"
@@ -427,7 +427,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6062,
+      "stars": 6218,
       "language": "Python",
       "titleZh": "Hut-hzf/ung220z-tool",
       "descriptionZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。"
@@ -483,7 +483,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5546,
+      "stars": 5559,
       "language": "TypeScript",
       "titleZh": "deepseek-ai/chat-demo",
       "descriptionZh": "聊天演示"
@@ -568,10 +568,26 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5526,
+      "stars": 5859,
       "language": "TypeScript",
       "titleZh": "XinaTian/MROffice",
       "descriptionZh": "MR Office — 最接近 Microsoft Office 的 AI 办公套件开源编辑器：在浏览器中处理文档、电子表格、演示文稿、PDF 和代码。每个编辑器中的 Copilot 都会与您一起编辑真正的 Word、Excel 和 PowerPoint 文件；MCP 服务器让 Claude、ChatGPT、Cursor 和 Codex 创建和编辑这些文件；只需一行代码即可将其嵌入您的应用程序。"
+    },
+    {
+      "id": "projects:simplexai-labs/linger",
+      "kind": "project",
+      "title": "simplexai-labs/linger",
+      "repo": "simplexai-labs/linger",
+      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+      "url": "https://github.com/simplexai-labs/linger",
+      "publishedAt": "2026-11-10T03:50:38Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5442,
+      "language": "TypeScript",
+      "titleZh": "simplexai-labs/linger",
+      "descriptionZh": "Linger是一款开源的个人代理，完全在您的电脑上运行。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常电脑中，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.3.7",
@@ -654,7 +670,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9100,
+      "stars": 9143,
       "language": "Swift",
       "titleZh": "huami1314/GestaltX",
       "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。"
@@ -670,7 +686,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8385,
+      "stars": 9013,
       "language": "JavaScript",
       "titleZh": "ersinkoc/phonebox",
       "descriptionZh": "将旧的安卓手机变成可定制的桌面面板和触摸控制面板，适用于 Windows、Linux 和 macOS。提供 124 个小部件和 30 个模板，用于系统统计、AI 编程、媒体和自动化，支持 13 种语言。USB 或配对的 Wi-Fi。无需云端。"
@@ -699,7 +715,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12201,
+      "stars": 12304,
       "language": "未标注",
       "titleZh": "janestreet/agent_skills",
       "descriptionZh": "客服代表技能"
@@ -715,7 +731,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12329,
+      "stars": 12410,
       "language": "Rust",
       "titleZh": "Minireel/HGhub",
       "descriptionZh": "插件媒体播放器"
@@ -731,7 +747,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6786,
+      "stars": 6846,
       "language": "TypeScript",
       "titleZh": "KKKKhazix/agent-autoloop",
       "descriptionZh": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
@@ -747,7 +763,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14209,
+      "stars": 14373,
       "language": "Rust",
       "titleZh": "libracoder/kiri",
       "descriptionZh": "适用于macOS、Windows和Linux的小型快速容器运行时，提供免费的Ngrok替代方案"
@@ -763,7 +779,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5400,
+      "stars": 5600,
       "language": "TypeScript",
       "titleZh": "mromidev/claude-animated-shorts",
       "descriptionZh": "免费的 Claude 技能：使用 three.js + Remotion 制作爆款动画短片（3D 世界中的 2D 角色）"
@@ -779,7 +795,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9271,
+      "stars": 9433,
       "language": "Go",
       "titleZh": "Lee-xeo/Claude-Cage",
       "descriptionZh": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。"
@@ -795,7 +811,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 45246,
+      "stars": 45762,
       "language": "Rust",
       "titleZh": "storytold/craft-anything",
       "descriptionZh": "打造任何事物：了解任何软件的运作方式，并打造您自己的软件。"
@@ -811,7 +827,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10404,
+      "stars": 10437,
       "language": "C++",
       "titleZh": "zortos293/Lichii",
       "descriptionZh": "非常实验性的 Nintendo Switch 2 模拟器"
@@ -827,26 +843,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 24785,
+      "stars": 24829,
       "language": "TypeScript",
       "titleZh": "deepseek-ai/dsh-superagent-prototype",
       "descriptionZh": "迈向更自主的代理系统"
-    },
-    {
-      "id": "projects:patch-gg/pixelfx",
-      "kind": "project",
-      "title": "patch-gg/pixelfx",
-      "repo": "patch-gg/pixelfx",
-      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "url": "https://github.com/patch-gg/pixelfx",
-      "publishedAt": "2026-10-30T06:43:25Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 9767,
-      "language": "JavaScript",
-      "titleZh": "patch-gg/pixelfx",
-      "descriptionZh": "244 种像素艺术效果，每种效果都是一段小代码。此外，还有一项 Claude Code 技能，让您能够自行创作。"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.0.0",
@@ -1009,7 +1009,7 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-11-29T02:18:28.626Z",
+      "updatedAt": "2026-11-30T02:26:35.162Z",
       "etag": "W/\"4be869134215f375cc5cdb38b1431f09\"",
       "lastModified": "Wed, 25 Nov 2026 22:19:24 GMT"
     },
@@ -1018,7 +1018,7 @@
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-11-29T02:18:28.626Z",
+      "updatedAt": "2026-11-30T02:26:35.162Z",
       "etag": "W/\"4be869134215f375cc5cdb38b1431f09\"",
       "lastModified": "Wed, 25 Nov 2026 22:19:24 GMT"
     },
@@ -1027,7 +1027,7 @@
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-11-29T02:18:28.626Z",
+      "updatedAt": "2026-11-30T02:26:35.162Z",
       "etag": "W/\"4d9fddf3c97c76fc63c16aa6137dcf41\""
     },
     {
@@ -1035,7 +1035,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-11-29T02:18:28.626Z",
+      "updatedAt": "2026-11-30T02:26:35.162Z",
       "etag": "W/\"dad78bc5441030be65a59673f515d549\""
     },
     {
@@ -1043,7 +1043,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-11-29T02:18:28.626Z",
+      "updatedAt": "2026-11-30T02:26:35.162Z",
       "etag": "W/\"5f7cf426102a08cc357a388e6eda4fe3\""
     },
     {
@@ -1051,19 +1051,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-11-29T02:18:28.626Z"
+      "updatedAt": "2026-11-30T02:26:35.162Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 5,
-    "translated": 5,
-    "cached": 53,
+    "requests": 1,
+    "translated": 1,
+    "cached": 59,
     "error": null,
-    "used": 875,
+    "used": 231,
     "dailyBudget": 4000,
-    "checkedAt": "2026-11-29T02:18:34.324Z"
+    "checkedAt": "2026-11-30T02:26:37.426Z"
   },
   "automation": {
     "enabled": true,
