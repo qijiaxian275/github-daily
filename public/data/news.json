@@ -1,7 +1,60 @@
 {
-  "updatedAt": "2026-12-01T03:18:01.453Z",
-  "lastAttemptAt": "2026-12-01T03:18:01.453Z",
+  "updatedAt": "2026-12-02T03:28:41.988Z",
+  "lastAttemptAt": "2026-12-02T03:28:41.988Z",
   "items": [
+    {
+      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "kind": "release",
+      "title": "Vite · v8.4.1",
+      "description": "Features css: declare style module sizes to Rolldown ( #24230 ) ( b7462b4 ) types: expose ResolvedEnvironmentOptions ( #24285 ) ( e0954f2 ) Bug Fixes deps: update @polka/compression to 1.0.0-next.28 ( #24267 ) ( 14c7399 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update ro",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "publishedAt": "2026-12-02T03:21:59.000Z",
+      "source": "Vite",
+      "sourceId": "vite",
+      "tag": "版本发布",
+      "titleZh": "Vite · v8.4.1",
+      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "kind": "official",
+      "title": "Targeted organization model rules are closing down",
+      "description": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "publishedAt": "2026-12-01T22:10:45.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "针对性组织模式规则即将关闭",
+      "descriptionZh": "我们即将停止在 github.com 和 GHE.com 上提供 Copilot Business 和 Copilot Enterprise 针对性组织模型规则的预览。对 Copilot 目标模型规则的支持将于 1 月 12 日结束……"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "kind": "official",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "description": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "publishedAt": "2026-12-01T21:10:28.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "即将推出的 GitHub 平台限制将保护客户体验",
+      "descriptionZh": "自 2027 年 1 月 5 日起，GitHub 将对关键的企业和组织功能实施平台限制。这些限制旨在帮助保持平台的稳定性、可用性和性能……"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "kind": "official",
+      "title": "The GitHub command palette, rebuilt",
+      "description": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "publishedAt": "2026-12-01T20:08:10.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "经过重构的 GitHub 命令面板",
+      "descriptionZh": "GitHub 的命令面板已从头开始重建，现已正式上线。经过五年的功能预览，经过重新构建的命令面板为……带来了以键盘为主的导航和搜索功能。"
+    },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v24.23.0",
       "kind": "release",
@@ -31,76 +84,76 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
       "kind": "official",
       "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "description": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now…",
-      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "description": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…",
+      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
       "publishedAt": "2026-11-30T23:04:03.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "弃用 OAuth 和 GitHub 应用的重定向 URI 片段",
-      "descriptionZh": "自 2027 年 2 月 1 日起，GitHub 将拒绝使用包含 URL 片段的重定向 URI 的 OAuth 授权请求。如果您的应用程序的回调 URL 包含片段，请立即将其删除……"
+      "descriptionZh": "自 2027 年 2 月 1 日起，GitHub 将拒绝使用包含 URL 片段的重定向 URI 的 OAuth 授权请求。如果您的应用程序的回调 URL 包含片段，请立即将其删除，以避免……"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "kind": "official",
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "description": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).…",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "description": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "publishedAt": "2026-11-30T21:12:27.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "Claude Opus 4.8（快速）将于 2026 年 11 月 30 日弃用",
-      "descriptionZh": "截至今天（2026年11月30日），我们已在所有GitHub Copilot体验（包括Copilot聊天、内联编辑、提问和代理模式以及代码补全）中弃用Claude Opus 4.8（快速）……"
+      "descriptionZh": "截至今天（2026年11月30日），我们已在所有GitHub Copilot体验（包括Copilot聊天、内联编辑、提问和代理模式以及代码补全）中弃用Claude Opus 4.8（快速版）。"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "kind": "official",
       "title": "Automation and more in GitHub Copilot for JetBrains",
-      "description": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new…",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "description": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.",
+      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "publishedAt": "2026-11-30T19:59:59.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "适用于 JetBrains 的 GitHub Copilot 中的自动化等功能",
-      "descriptionZh": "本次更新为 GitHub Copilot for JetBrains 带来了自动化、更多模型选项以及扩展的变更审核功能。它还使设置更易于浏览，聊天会话也更加可靠。最新动态……"
+      "descriptionZh": "本次更新为 GitHub Copilot for JetBrains 带来了自动化、更多模型选项以及扩展的变更审核功能。它还使设置更易于浏览，聊天会话更加可靠。"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
       "kind": "official",
       "title": "GitHub Code Quality enablement and disablement fixes",
-      "description": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned…",
-      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "description": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha…",
+      "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
       "publishedAt": "2026-11-30T19:41:45.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "GitHub 代码质量启用和禁用修复",
-      "descriptionZh": "我们修复了导致您的组织级 GitHub 代码质量设置无法在所有仓库中始终如一地生效的漏洞。这些漏洞可能导致代码质量功能在您关闭后仍继续运行并产生费用……"
+      "descriptionZh": "我们修复了导致您的组织级 GitHub 代码质量设置无法在所有仓库中始终生效的漏洞。这些漏洞可能导致代码质量功能持续运行并产生……"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
       "kind": "official",
       "title": "npm batch approval releases for staged packages",
-      "description": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentication (2FA) approval.…",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "description": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti…",
+      "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
       "publishedAt": "2026-11-30T17:36:51.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "针对分阶段包的 npm 批量审批发布",
-      "descriptionZh": "npm 的分阶段发布计划让包维护者能够将多个分阶段版本（每个包最多一个版本）捆绑到一个分组批次中，并在一次双因素身份验证 (2FA) 批准下一起发布……"
+      "descriptionZh": "npm 的分阶段发布计划让包维护者能够将多个分阶段版本（每个包最多一个版本）捆绑到一个分组批次中，并在一次双因素身份验证下一起发布……"
     },
     {
-      "id": "blog:https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "kind": "official",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "publishedAt": "2026-11-30T17:30:00.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -109,11 +162,11 @@
       "descriptionZh": "Copilot 代码审查如何结合独立 AI 审查人员，以更少的干扰发现更多漏洞。"
     },
     {
-      "id": "blog:https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "id": "blog:https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "kind": "official",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
       "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "publishedAt": "2026-11-30T16:00:00.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -164,22 +217,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:trustno1-coder/VIctory-NVIDIA",
-      "kind": "project",
-      "title": "trustno1-coder/VIctory-NVIDIA",
-      "repo": "trustno1-coder/VIctory-NVIDIA",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "publishedAt": "2026-11-25T23:35:29Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 10982,
-      "language": "Rust",
-      "titleZh": "trustno1-coder/VIctory-NVIDIA",
-      "descriptionZh": "VIctory（Xbox Series兼容层）针对NVIDIA RTX显卡进行了优化：Series X在2560x1440分辨率下使用DLSS，在RTX 5070上约26-30 fps，DLSS帧生成2x-6x，F1设置菜单和F3统计面板，开阔水域无暗块。基于多个代码仓库合并而成。不包含游戏文件或NVIDIA文件。"
-    },
-    {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.106.0",
       "kind": "release",
       "title": "GitHub CLI 2.106.0",
@@ -194,24 +231,24 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
       "kind": "official",
       "title": "Copilot code review billing will default to the organization",
-      "description": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep…",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "description": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele…",
+      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
       "publishedAt": "2026-11-25T22:18:03.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "Copilot 代码审核账单将默认为组织账单",
-      "descriptionZh": "如果您尚未选择如何向拥有 Copilot 许可证的成员收取 Copilot 代码审核费用，则从 2026 年 12 月 30 日起，这些审核费用将由您的组织承担。要继续……"
+      "descriptionZh": "如果您尚未选择如何向拥有 Copilot 许可证的成员收取 Copilot 代码审核费用，则从 2026 年 12 月 30 日起，这些审核费用将向您的组织收取。要保持账单不变，请选择……"
     },
     {
-      "id": "blog:https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "id": "blog:https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "kind": "official",
       "title": "Art of play in the age of AI",
-      "description": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers.",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "description": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "publishedAt": "2026-11-25T16:00:00.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -220,17 +257,33 @@
       "descriptionZh": "现在，代码的交付速度比以往任何时候都快，您有更多时间可以投入到纯粹出于兴趣的项目中。以下是我们作为开发者可以通过这个过程学到的东西。"
     },
     {
-      "id": "blog:https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "kind": "official",
       "title": "How to choose the next safe step in application modernization",
       "description": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "publishedAt": "2026-11-25T15:00:00.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
       "tag": "官方博客",
       "titleZh": "如何选择应用程序现代化的下一个安全步骤",
       "descriptionZh": "了解如何评估旧版应用程序、选择有界限的现代化改造步骤，以及如何使用 GitHub Copilot 代理技能重复使用该方法。"
+    },
+    {
+      "id": "projects:nexu-io/opengame",
+      "kind": "project",
+      "title": "nexu-io/opengame",
+      "repo": "nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-11-25T10:35:45Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 4618,
+      "language": "TypeScript",
+      "titleZh": "nexu-io/opengame",
+      "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
@@ -247,85 +300,30 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "changelog:https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "id": "changelog:https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
       "kind": "official",
       "title": "More predictable notifications on GitHub.com",
-      "description": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity.…",
-      "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "description": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of…",
+      "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
       "publishedAt": "2026-11-24T16:40:59.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
       "tag": "产品更新",
       "titleZh": "GitHub.com 上更具可预测性的通知",
-      "descriptionZh": "从2026年12月1日起，我们将在一周内迁移GitHub.com上的通知，以使订阅更具可预测性，纠正意外行为，并支持不断增长的活动规模……"
+      "descriptionZh": "从2026年12月1日起，我们将在一周内迁移GitHub.com上的通知，以使订阅更具可预测性，纠正意外行为，并支持……不断增长的规模。"
     },
     {
-      "id": "blog:https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "id": "blog:https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "kind": "official",
       "title": "These are the gifts developers will actually want",
-      "description": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "description": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
       "tag": "官方博客",
       "titleZh": "这些是开发人员真正想要的礼物",
-      "descriptionZh": "您要为其选购礼物的开发者尚未与您分享他们的节日心愿单？快来看看这些礼物，还有我们全周的黑色星期五折扣。"
-    },
-    {
-      "id": "projects:Marvisak/VIctory",
-      "kind": "project",
-      "title": "Marvisak/VIctory",
-      "repo": "Marvisak/VIctory",
-      "description": "An attempt at running GTA VI on PC",
-      "url": "https://github.com/Marvisak/VIctory",
-      "publishedAt": "2026-11-23T21:47:25Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 14625,
-      "language": "Rust",
-      "titleZh": "Marvisak/VIctory",
-      "descriptionZh": "尝试在PC上运行《GTA VI》"
-    },
-    {
-      "id": "changelog:https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-      "kind": "official",
-      "title": "Issue statuses and repository boards are in public preview",
-      "description": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight…",
-      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-      "publishedAt": "2026-11-23T20:37:11.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "问题状态和代码仓库看板处于公开预览状态",
-      "descriptionZh": "“未结”或“已结”并不总能说明问题的当前状态。现在，您可以使用更具体的状态，让您的团队和客服代表了解正在处理的问题的共同背景……"
-    },
-    {
-      "id": "changelog:https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-      "kind": "official",
-      "title": "Secret scanning reduces false positives for Slack",
-      "description": "Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs…",
-      "url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-      "publishedAt": "2026-11-23T18:32:59.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "密钥扫描可减少 Slack 的误报",
-      "descriptionZh": "密钥扫描现已减少对 Slack 密钥的误报检测。误报减少以下检测器改进可减少受支持的密钥的误报匹配。提供商密钥类型改进Slack slack_incoming_webhook_url排除URL…"
-    },
-    {
-      "id": "changelog:https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-      "kind": "official",
-      "title": "Code coverage uploads now flag invalid report formats",
-      "description": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the…",
-      "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-      "publishedAt": "2026-11-23T15:28:36.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "代码覆盖率上传现已标记无效的报告格式",
-      "descriptionZh": "GitHub 代码质量 upload-code-coverage 操作现在会检查您的覆盖率报告是否为 Cobertura XML 格式。如果报告的格式不受支持，则上传步骤将失败，并且……"
+      "descriptionZh": "您要为其选购礼物的开发者尚未与您分享他们的节日心愿单？快来看看这些礼物，以及我们全周的黑色星期五折扣。"
     },
     {
       "id": "projects:4lwayz/portwatch-vi",
@@ -338,7 +336,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7950,
+      "stars": 8088,
       "language": "JavaScript",
       "titleZh": "4lwayz/portwatch-vi",
       "descriptionZh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。"
@@ -354,7 +352,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5140,
+      "stars": 5337,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
       "descriptionZh": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为与之前相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
@@ -370,7 +368,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8937,
+      "stars": 8970,
       "language": "Rust",
       "titleZh": "xcl-dev/xcl",
       "descriptionZh": "适用于 Windows 的 Xbox Series 兼容层——以原生方式运行主机游戏代码，重新实现主机系统库并重新编译 RDNA2 着色器为 DXIL"
@@ -386,17 +384,17 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 4870,
+      "stars": 4943,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
     },
     {
-      "id": "blog:https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "id": "blog:https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "kind": "official",
       "title": "The best things in open source are built together",
       "description": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.",
-      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "publishedAt": "2026-11-19T16:00:00.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -419,11 +417,11 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "blog:https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "id": "blog:https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "kind": "official",
       "title": "Maintainers don’t need more AI bug reports. They need fixes.",
       "description": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "publishedAt": "2026-11-17T18:29:29.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -432,11 +430,11 @@
       "descriptionZh": "在 Codename MDASH 试点项目中，GitHub 和微软将数千条原始 AI 发现转化为 99 份经过核查的私有报告，其中包含针对六个广泛使用的开源项目的建议修复方案。维护者已经修复了一半以上的问题。"
     },
     {
-      "id": "blog:https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "id": "blog:https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "kind": "official",
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
       "description": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.",
-      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "publishedAt": "2026-11-17T18:20:40.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -483,7 +481,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12115,
+      "stars": 12727,
       "language": "Rust",
       "titleZh": "erkamyaman/rust-anything",
       "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行比对。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 和 PowerShell。"
@@ -513,17 +511,17 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6389,
+      "stars": 6507,
       "language": "Python",
       "titleZh": "Hut-hzf/ung220z-tool",
       "descriptionZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。"
     },
     {
-      "id": "blog:https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+      "id": "blog:https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
       "kind": "official",
       "title": "GitHub availability report: October 2026",
       "description": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services.",
-      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
       "publishedAt": "2026-11-13T00:20:16.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -532,11 +530,11 @@
       "descriptionZh": "10月份，我们经历了八起导致GitHub服务性能下降的事件。"
     },
     {
-      "id": "blog:https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
       "kind": "official",
       "title": "Build once, run on any agent: A practical guide to agent skills",
       "description": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.",
-      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
       "publishedAt": "2026-11-12T22:54:52.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
@@ -555,7 +553,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 4979,
+      "stars": 5525,
       "language": "TypeScript",
       "titleZh": "pithings/unkernel",
       "descriptionZh": "一个真正的Linux内核，编译成WebAssembly。它在不到一秒钟的时间内即可启动到 shell。"
@@ -585,7 +583,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5578,
+      "stars": 5594,
       "language": "TypeScript",
       "titleZh": "deepseek-ai/chat-demo",
       "descriptionZh": "聊天演示"
@@ -633,6 +631,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:Eynnzerr/TelemetryCleaner",
+      "kind": "project",
+      "title": "Eynnzerr/TelemetryCleaner",
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "publishedAt": "2026-11-11T06:25:10Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 4909,
+      "language": "Kotlin",
+      "titleZh": "Eynnzerr/TelemetryCleaner",
+      "descriptionZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块"
+    },
+    {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.3.8",
       "kind": "release",
       "title": "Vite · v8.3.8",
@@ -657,7 +671,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6137,
+      "stars": 4921,
       "language": "TypeScript",
       "titleZh": "XinaTian/MROffice",
       "descriptionZh": "MR Office — 最接近 Microsoft Office 的 AI 办公套件开源编辑器：在浏览器中处理文档、电子表格、演示文稿、PDF 和代码。每个编辑器中的 Copilot 都会与您一起编辑真正的 Word、Excel 和 PowerPoint 文件；MCP 服务器让 Claude、ChatGPT、Cursor 和 Codex 创建和编辑这些文件；只需一行代码即可将其嵌入您的应用程序。"
@@ -673,7 +687,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5615,
+      "stars": 5760,
       "language": "TypeScript",
       "titleZh": "simplexai-labs/linger",
       "descriptionZh": "Linger是一款开源的个人代理，完全在您的电脑上运行。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常电脑中，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。"
@@ -689,20 +703,6 @@
       "sourceId": "vite",
       "tag": "版本发布",
       "titleZh": "Vite · v8.3.7",
-      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
-      "id": "vite:https://github.com/vitejs/vite/releases/tag/v7.3.8",
-      "kind": "release",
-      "title": "Vite · v7.3.8",
-      "description": "Please refer to CHANGELOG.md for details.",
-      "url": "https://github.com/vitejs/vite/releases/tag/v7.3.8",
-      "publishedAt": "2026-11-09T11:00:57.000Z",
-      "source": "Vite",
-      "sourceId": "vite",
-      "tag": "版本发布",
-      "titleZh": "Vite · v7.3.8",
       "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
     },
@@ -759,7 +759,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9173,
+      "stars": 9220,
       "language": "Swift",
       "titleZh": "huami1314/GestaltX",
       "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。"
@@ -775,10 +775,26 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9521,
+      "stars": 10171,
       "language": "JavaScript",
       "titleZh": "ersinkoc/phonebox",
       "descriptionZh": "将旧的安卓手机变成可定制的桌面面板和触摸控制面板，适用于 Windows、Linux 和 macOS。提供 124 个小部件和 30 个模板，用于系统统计、AI 编程、媒体和自动化，支持 13 种语言。USB 或配对的 Wi-Fi。无需云端。"
+    },
+    {
+      "id": "projects:JenkinWoo/sheeridVerify",
+      "kind": "project",
+      "title": "JenkinWoo/sheeridVerify",
+      "repo": "JenkinWoo/sheeridVerify",
+      "description": "暂无项目描述",
+      "url": "https://github.com/JenkinWoo/sheeridVerify",
+      "publishedAt": "2026-11-06T09:28:09Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 4748,
+      "language": "JavaScript",
+      "titleZh": "JenkinWoo/sheeridVerify",
+      "descriptionZh": "暂无项目描述"
     },
     {
       "id": "projects:janestreet/agent_skills",
@@ -791,7 +807,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12791,
+      "stars": 13834,
       "language": "未标注",
       "titleZh": "janestreet/agent_skills",
       "descriptionZh": "客服代表技能"
@@ -807,7 +823,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12495,
+      "stars": 12569,
       "language": "Rust",
       "titleZh": "Minireel/HGhub",
       "descriptionZh": "插件媒体播放器"
@@ -823,7 +839,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6930,
+      "stars": 6994,
       "language": "TypeScript",
       "titleZh": "KKKKhazix/agent-autoloop",
       "descriptionZh": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
@@ -839,7 +855,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14758,
+      "stars": 15171,
       "language": "Rust",
       "titleZh": "libracoder/kiri",
       "descriptionZh": "适用于macOS、Windows和Linux的小型快速容器运行时，提供免费的Ngrok替代方案"
@@ -855,26 +871,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5429,
+      "stars": 5660,
       "language": "Rust",
       "titleZh": "expo/exact",
       "descriptionZh": "Agent Native 是一种基于 Rust 的高性能方式，用于在 Web、iOS、macOS、Android、Linux 和其他平台上构建应用。"
-    },
-    {
-      "id": "projects:mromidev/claude-animated-shorts",
-      "kind": "project",
-      "title": "mromidev/claude-animated-shorts",
-      "repo": "mromidev/claude-animated-shorts",
-      "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
-      "url": "https://github.com/mromidev/claude-animated-shorts",
-      "publishedAt": "2026-11-01T05:50:38Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5725,
-      "language": "TypeScript",
-      "titleZh": "mromidev/claude-animated-shorts",
-      "descriptionZh": "免费的 Claude 技能：使用 three.js + Remotion 制作爆款动画短片（3D 世界中的 2D 角色）"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.0.0",
@@ -1009,25 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-01T03:18:01.453Z",
-      "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
-      "lastModified": "Mon, 30 Nov 2026 23:06:03 GMT"
+      "updatedAt": "2026-12-02T03:28:41.988Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-01T03:18:01.453Z",
-      "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
-      "lastModified": "Mon, 30 Nov 2026 23:06:03 GMT"
+      "updatedAt": "2026-12-02T03:28:41.988Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-01T03:18:01.453Z",
+      "updatedAt": "2026-12-02T03:28:41.988Z",
       "etag": "W/\"4d9fddf3c97c76fc63c16aa6137dcf41\""
     },
     {
@@ -1035,7 +1031,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-01T03:18:01.453Z",
+      "updatedAt": "2026-12-02T03:28:41.988Z",
       "etag": "W/\"041869483973abd2aa67597e34337a13\""
     },
     {
@@ -1043,27 +1039,27 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-01T03:18:01.453Z",
-      "etag": "W/\"5f7cf426102a08cc357a388e6eda4fe3\""
+      "updatedAt": "2026-12-02T03:28:41.988Z",
+      "etag": "W/\"560490c5e89b0f7d0ca8559e382be598\""
     },
     {
       "id": "projects",
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-01T03:18:01.453Z"
+      "updatedAt": "2026-12-02T03:28:41.988Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 18,
-    "translated": 18,
+    "requests": 16,
+    "translated": 16,
     "cached": 42,
     "error": null,
-    "used": 2227,
+    "used": 2735,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-01T03:18:15.584Z"
+    "checkedAt": "2026-12-02T03:28:56.083Z"
   },
   "automation": {
     "enabled": true,
