@@ -880,8 +880,76 @@
     "ce7baef3e193090af4828d67fda0f61618bb65dd91c726b138a9027493d013e7": {
       "text": "从2026年12月2日（星期三）开始，GitHub Actions将默认阻止受影响的公共仓库中的pull_request_target工作流，除非适用的GitHub Actions事件策略明确……",
       "at": "2026-12-03T03:42:53.835Z"
+    },
+    "1a33435e3e9067b039a00c059c6c21a2adf7ab672872532fa34e8471cf38effc": {
+      "text": "GitHub Copilot 服务器到服务器身份验证现已正式推出",
+      "at": "2026-12-04T03:05:39.047Z"
+    },
+    "ccd6d0f8d02851be2940c030b002fcd99f47855be6efd4eaa9e7c522ee30ecbe": {
+      "text": "针对评论和审核的拉取请求概览更新",
+      "at": "2026-12-04T03:05:39.974Z"
+    },
+    "973475da98d0cbe816a2b035e7c106faf214ba8221ddc93e286ee209eb02d511": {
+      "text": "Copilot 代码审查：依赖项漏洞和许可证合规性扫描",
+      "at": "2026-12-04T03:05:40.674Z"
+    },
+    "32d89b78e5a03ff1e8882fdc74a956ac8eeaeae8054a3473a696d01bd64d9ef1": {
+      "text": "公开预览版中的重点问题时间轴",
+      "at": "2026-12-04T03:05:41.299Z"
+    },
+    "ec5b08e757d3c8d1cacd6698ac7285078387ce5fa9a931d922b2d3822fe5f75b": {
+      "text": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
+      "at": "2026-12-04T03:05:41.961Z"
+    },
+    "1f67cb3a89b1c1a4ef07ba252a85c391aed9987f6ea31caef5d73521b9bdff5a": {
+      "text": "SHA-256 Git 仓库现已进入公开预览阶段",
+      "at": "2026-12-04T03:05:42.635Z"
+    },
+    "4633722bb60a10a6b973c86e59f6869cfb9fab08591672af87ebd6eb285868b3": {
+      "text": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器",
+      "at": "2026-12-04T03:05:43.508Z"
+    },
+    "badaf4ddc5865ead047ce1a2ebfa6990c05a4a4d0a59a1726907d900cd5e01b6": {
+      "text": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。",
+      "at": "2026-12-04T03:05:44.371Z"
+    },
+    "24f21b26837fcab99432fe50bce11512f594a38b046af278e12bfa1c7e959880": {
+      "text": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)",
+      "at": "2026-12-04T03:05:44.989Z"
+    },
+    "5cfc0ab8d98310a0f05e16b18818234e5bde8cc81ce0e24869170e7f4d5cb7ab": {
+      "text": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。",
+      "at": "2026-12-04T03:05:45.790Z"
+    },
+    "156b0368ea244f5370edf4350f6ae611930946ba103fa9186af14b316a091006": {
+      "text": "MR Office 现已成为 MRNote 的一部分 → github.com/mrnote-ai/MRNote。最接近 Microsoft Office（文档、电子表格、演示文稿、PDF、代码）的开源编辑器继续在 MRNote AI 工作空间中提供：笔记本、画布、数据库、日历。Copilot 可编辑真实的 Word、Excel 和 PowerPoint 文件；MCP 适用于 Claude、ChatGPT 和 Codex。",
+      "at": "2026-12-04T03:05:46.823Z"
+    },
+    "a89c03a511864b4d805939ad1918c3a226a81cfc1eab3381c1cb68a6c78591c8": {
+      "text": "GitHub Copilot 的服务器到服务器身份验证现已正式推出。此功能于 10 月份在公开预览版中推出，使使用 Copilot SDK 构建的服务和代理能够使用短…",
+      "at": "2026-12-04T03:05:47.627Z"
+    },
+    "56f8943920f50784740eb763a5cedb12b0ffaf95ff6d92c9da530a8fd2510cf4": {
+      "text": "您现在可以在拉取请求“概览”页面上更轻松地更新分支、管理合并队列以及扫描评论和审核。",
+      "at": "2026-12-04T03:05:48.562Z"
+    },
+    "4d55f4565a7bdd7fc50225b30a295961481832b338bdc963b69aa07ea54d1de4": {
+      "text": "Copilot 代码审核现在可以在添加有风险依赖项的拉取请求中标记该依赖项，以便您在合并之前进行修复。两种扫描均处于公开预览阶段，可能会发生变化。",
+      "at": "2026-12-04T03:05:49.450Z"
+    },
+    "16c42ba208465a66663caf936c661784fe42d0d0329e498833ce557a41cd21a4": {
+      "text": "跟进一个问题不应意味着滚动浏览事件或反复选择“加载更多”来关注对话。",
+      "at": "2026-12-04T03:05:50.236Z"
+    },
+    "d4e93bf1736fb2aabf6db7bf6bdc622bb8d81f33b3d80fb62a2c4c287924b8c0": {
+      "text": "现在，您可以使用连接器（即经 GitHub 验证的 MCP 服务器）将另外 17 项服务连接到 GitHub Copilot。新连接器现已进入公开预览阶段，并加入了您……的 30 多项服务。",
+      "at": "2026-12-04T03:05:51.083Z"
+    },
+    "bcbd2ffb19785e25dc20d4476aef245d1cd23581277457ca0c8153814b34d224": {
+      "text": "现在，github.com和GitHub Enterprise Cloud（带数据驻留）的公测版支持使用SHA-256的Git仓库，为您提供了一种比SHA-1更安全的替代方案，适用于新……",
+      "at": "2026-12-04T03:05:52.346Z"
     }
   },
-  "day": "2026-12-03",
-  "used": 1602
+  "day": "2026-12-04",
+  "used": 2288
 }
