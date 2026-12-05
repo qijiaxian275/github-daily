@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-04T03:05:34.867Z",
-  "lastAttemptAt": "2026-12-04T03:05:34.867Z",
+  "updatedAt": "2026-12-05T02:33:56.060Z",
+  "lastAttemptAt": "2026-12-05T02:33:56.060Z",
   "items": [
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "kind": "official",
+      "title": "Billing contact email verification is now available",
+      "description": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit…",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "publishedAt": "2026-12-04T23:13:59.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "账单联系人邮箱验证现已上线",
+      "descriptionZh": "账单邮箱验证现已推出，可作为组织和企业账号的额外防护措施。这有助于确认对账单联系人邮箱地址的访问权限，并为管理员提供……"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "kind": "official",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "description": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected.",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "publishedAt": "2026-12-04T22:59:55.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "新的 GitHub 应用和 OAuth 应用需要过期的用户令牌",
+      "descriptionZh": "自 2027 年 1 月 5 日起，新注册的 GitHub 应用和 OAuth 应用仅支持即将过期的用户访问令牌。在此之前颁发的令牌不受影响。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "kind": "official",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "description": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "publishedAt": "2026-12-04T22:38:42.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "Copilot 使用情况指标 API 添加了用户拉取请求活动",
+      "descriptionZh": "Copilot使用情况指标API中的用户级1天和28天报告现已包含企业和组织的拉取请求活动。每个用户行都包含一个pull_requests对象，显示……"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "kind": "official",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "description": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "publishedAt": "2026-12-04T20:53:47.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布版本",
+      "descriptionZh": "此变更日志重点介绍了 2026 年 11 月期间发布的 VS Code v1.145、v1.146、v1.147 和 v1.148 的主要更新。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "kind": "official",
+      "title": "Repository code coverage view is now in public preview",
+      "description": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "publishedAt": "2026-12-04T18:06:45.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "代码仓库代码覆盖率视图现已进入公开预览阶段",
+      "descriptionZh": "GitHub 代码质量现在为每个代码仓库提供了一个代码覆盖率视图，目前处于公开预览阶段。代码覆盖率衡量的是您的测试所执行的已报告源代码行所占的百分比。在您的代码仓库中……"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "kind": "official",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "description": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "publishedAt": "2026-12-04T09:57:29.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "CodeQL 2.27.5/6 提高了准确性并更新了捆绑的 JDK",
+      "descriptionZh": "CodeQL 是 GitHub 代码扫描背后的静态分析引擎，可查找并修复代码中的安全问题。我们最近发布了CodeQL 2.27.5和2.27.6。CodeQL 2.27.5 带来了检测……"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
       "kind": "official",
@@ -69,32 +147,6 @@
       "descriptionZh": "跟进一个问题不应意味着滚动浏览事件或反复选择“加载更多”来关注对话。"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "kind": "official",
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "description": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "publishedAt": "2026-12-03T20:05:47.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
-      "descriptionZh": "现在，您可以使用连接器（即经 GitHub 验证的 MCP 服务器）将另外 17 项服务连接到 GitHub Copilot。新连接器现已进入公开预览阶段，并加入了您……的 30 多项服务。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "kind": "official",
-      "title": "SHA-256 Git repositories are now in public preview",
-      "description": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r…",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "publishedAt": "2026-12-03T17:11:20.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "SHA-256 Git 仓库现已进入公开预览阶段",
-      "descriptionZh": "现在，github.com和GitHub Enterprise Cloud（带数据驻留）的公测版支持使用SHA-256的Git仓库，为您提供了一种比SHA-1更安全的替代方案，适用于新……"
-    },
-    {
       "id": "blog:https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "kind": "official",
       "title": "How do you build securely when AI is writing more of the code?",
@@ -108,19 +160,6 @@
       "descriptionZh": "人工智能可以更快地编写更多代码，但安全性仍需要您的判断。了解GitHub如何在您工作的地方将静态安全分析与人工智能驱动的安全分析相结合。"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "kind": "official",
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "description": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "publishedAt": "2026-12-02T18:22:05.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "AI 使用情况 REST API 中的按模型代币明细",
-      "descriptionZh": "您现在可以从GitHub REST API获取AI积分背后的代币按模型细分情况。以下AI积分使用端点返回令牌计数："
-    },
-    {
       "id": "projects:wrong-nebula/forma",
       "kind": "project",
       "title": "wrong-nebula/forma",
@@ -131,49 +170,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5435,
+      "stars": 7847,
       "language": "Rust",
       "titleZh": "wrong-nebula/forma",
       "descriptionZh": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-      "kind": "official",
-      "title": "Billing usage report API limited to the past 24 months",
-      "description": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-      "publishedAt": "2026-12-02T16:31:54.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "账单使用情况报告 API 仅限过去 24 个月的数据",
-      "descriptionZh": "自 2027 年 1 月 1 日起，“获取账单使用情况报告”REST API 端点仅返回过去 24 个月的数据。这与其他账单使用情况报告端点的保留期一致，例如……"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
-      "kind": "official",
-      "title": "Usage reports now include a user ID column",
-      "description": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…",
-      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
-      "publishedAt": "2026-12-02T16:07:21.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "使用情况报告现已包含用户 ID 列",
-      "descriptionZh": "包含“用户名”列的使用情况报告现在在其旁边包含“user_id”列。该列包含产生使用量的账户的 ID，包括机器人账户，对于我们来说，该列为空……"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-      "kind": "official",
-      "title": "pull_request_target enforcement begins December 2",
-      "description": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-      "publishedAt": "2026-12-02T13:44:10.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "pull_request_target 强制执行将于 12 月 2 日开始",
-      "descriptionZh": "从2026年12月2日（星期三）开始，GitHub Actions将默认阻止受影响的公共仓库中的pull_request_target工作流，除非适用的GitHub Actions事件策略明确……"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.1",
@@ -254,26 +254,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6364,
+      "stars": 6676,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "暂无项目描述"
-    },
-    {
-      "id": "projects:gary23w/f-ck_data_brokers",
-      "kind": "project",
-      "title": "gary23w/f-ck_data_brokers",
-      "repo": "gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "publishedAt": "2026-11-26T17:53:07Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 4395,
-      "language": "Python",
-      "titleZh": "gary23w/f-ck_data_brokers",
-      "descriptionZh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0",
@@ -342,7 +326,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 4746,
+      "stars": 4845,
       "language": "Swift",
       "titleZh": "Reukix/Reloc",
       "descriptionZh": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)"
@@ -384,7 +368,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5242,
+      "stars": 5476,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -394,16 +378,16 @@
       "kind": "project",
       "title": "alesha-pro/llm.asm",
       "repo": "alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "publishedAt": "2026-11-25T07:28:51Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5573,
+      "stars": 5849,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
-      "descriptionZh": "Qwen3-0.6B 推理（12 KB）、裸机可引导操作系统（22 KB）以及从零开始的 Mini-GPT 训练器，带实时盲文 TUI（32 KB），100% 纯 x86-64 NASM 汇编。零 C、零 libc、零依赖。"
+      "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
@@ -443,7 +427,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8367,
+      "stars": 8461,
       "language": "JavaScript",
       "titleZh": "4lwayz/portwatch-vi",
       "descriptionZh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。"
@@ -459,7 +443,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5922,
+      "stars": 6482,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
       "descriptionZh": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为与之前相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
@@ -475,7 +459,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5506,
+      "stars": 5634,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
@@ -562,6 +546,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:WhiteBr1ck/agy-powertools",
+      "kind": "project",
+      "title": "WhiteBr1ck/agy-powertools",
+      "repo": "WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "publishedAt": "2026-11-16T21:35:31Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 4654,
+      "language": "JavaScript",
+      "titleZh": "WhiteBr1ck/agy-powertools",
+      "descriptionZh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
+    },
+    {
       "id": "projects:krisgfx9/Wireless-Device-Battery-Monitor",
       "kind": "project",
       "title": "krisgfx9/Wireless-Device-Battery-Monitor",
@@ -572,7 +572,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6178,
+      "stars": 6250,
       "language": "C++",
       "titleZh": "krisgfx9/Wireless-Device-Battery-Monitor",
       "descriptionZh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。"
@@ -588,7 +588,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 13516,
+      "stars": 14055,
       "language": "Rust",
       "titleZh": "erkamyaman/rust-anything",
       "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
@@ -618,7 +618,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7174,
+      "stars": 7278,
       "language": "Python",
       "titleZh": "Hut-hzf/ung220z-tool",
       "descriptionZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。"
@@ -647,7 +647,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6134,
+      "stars": 6334,
       "language": "TypeScript",
       "titleZh": "pithings/unkernel",
       "descriptionZh": "一个真正的Linux内核，编译成WebAssembly。它在不到一秒钟的时间内即可启动到 shell。"
@@ -677,7 +677,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5638,
+      "stars": 5656,
       "language": "TypeScript",
       "titleZh": "deepseek-ai/chat-demo",
       "descriptionZh": "聊天演示"
@@ -735,7 +735,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5372,
+      "stars": 5702,
       "language": "Kotlin",
       "titleZh": "Eynnzerr/TelemetryCleaner",
       "descriptionZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块"
@@ -765,7 +765,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5024,
+      "stars": 5046,
       "language": "TypeScript",
       "titleZh": "XinaTian/MROffice",
       "descriptionZh": "MR Office 现已成为 MRNote 的一部分 → github.com/mrnote-ai/MRNote。最接近 Microsoft Office（文档、电子表格、演示文稿、PDF、代码）的开源编辑器继续在 MRNote AI 工作空间中提供：笔记本、画布、数据库、日历。Copilot 可编辑真实的 Word、Excel 和 PowerPoint 文件；MCP 适用于 Claude、ChatGPT 和 Codex。"
@@ -781,7 +781,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6017,
+      "stars": 6116,
       "language": "TypeScript",
       "titleZh": "simplexai-labs/linger",
       "descriptionZh": "Linger是一款开源的个人代理，完全在您的电脑上运行。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常电脑中，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。"
@@ -853,7 +853,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9290,
+      "stars": 9317,
       "language": "Swift",
       "titleZh": "huami1314/GestaltX",
       "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。"
@@ -869,7 +869,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11453,
+      "stars": 12029,
       "language": "JavaScript",
       "titleZh": "ersinkoc/phonebox",
       "descriptionZh": "将旧的安卓手机变成可定制的桌面面板和触摸控制面板，适用于 Windows、Linux 和 macOS。提供 124 个小部件和 30 个模板，用于系统统计、AI 编程、媒体和自动化，支持 13 种语言。USB 或配对的 Wi-Fi。无需云端。"
@@ -885,7 +885,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 4853,
+      "stars": 4934,
       "language": "JavaScript",
       "titleZh": "JenkinWoo/sheeridVerify",
       "descriptionZh": "暂无项目描述"
@@ -1009,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-04T03:05:34.867Z"
+      "updatedAt": "2026-12-05T02:33:56.060Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-04T03:05:34.867Z"
+      "updatedAt": "2026-12-05T02:33:56.060Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-04T03:05:34.867Z",
+      "updatedAt": "2026-12-05T02:33:56.060Z",
       "etag": "W/\"df7acca662214cb22e7ba0ef634cc483\""
     },
     {
@@ -1031,7 +1031,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-04T03:05:34.867Z",
+      "updatedAt": "2026-12-05T02:33:56.060Z",
       "etag": "W/\"041869483973abd2aa67597e34337a13\""
     },
     {
@@ -1039,7 +1039,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-04T03:05:34.867Z",
+      "updatedAt": "2026-12-05T02:33:56.060Z",
       "etag": "W/\"560490c5e89b0f7d0ca8559e382be598\""
     },
     {
@@ -1047,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-04T03:05:34.867Z"
+      "updatedAt": "2026-12-05T02:33:56.060Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 17,
-    "translated": 17,
-    "cached": 41,
+    "requests": 13,
+    "translated": 13,
+    "cached": 46,
     "error": null,
-    "used": 2288,
+    "used": 1608,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-04T03:05:52.346Z"
+    "checkedAt": "2026-12-05T02:34:08.961Z"
   },
   "automation": {
     "enabled": true,
