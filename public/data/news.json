@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-06T02:19:31.398Z",
-  "lastAttemptAt": "2026-12-06T02:19:31.398Z",
+  "updatedAt": "2026-12-07T02:24:56.175Z",
+  "lastAttemptAt": "2026-12-07T02:24:56.175Z",
   "items": [
+    {
+      "id": "projects:larpcity/larp",
+      "kind": "project",
+      "title": "larpcity/larp",
+      "repo": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "url": "https://github.com/larpcity/larp",
+      "publishedAt": "2026-12-05T11:09:19Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 6050,
+      "language": "HLSL",
+      "titleZh": "larpcity/larp"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
       "kind": "official",
@@ -170,7 +185,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9903,
+      "stars": 11346,
       "language": "Rust",
       "titleZh": "wrong-nebula/forma",
       "descriptionZh": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器"
@@ -254,7 +269,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7076,
+      "stars": 7353,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "暂无项目描述"
@@ -326,7 +341,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 4917,
+      "stars": 4993,
       "language": "Swift",
       "titleZh": "Reukix/Reloc",
       "descriptionZh": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)"
@@ -368,7 +383,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5646,
+      "stars": 5845,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -384,7 +399,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6137,
+      "stars": 6410,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -427,7 +442,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8570,
+      "stars": 8690,
       "language": "JavaScript",
       "titleZh": "4lwayz/portwatch-vi",
       "descriptionZh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。"
@@ -443,7 +458,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6665,
+      "stars": 6824,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
       "descriptionZh": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为与之前相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
@@ -459,7 +474,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5725,
+      "stars": 5831,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
@@ -556,7 +571,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 4811,
+      "stars": 4973,
       "language": "JavaScript",
       "titleZh": "WhiteBr1ck/agy-powertools",
       "descriptionZh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
@@ -572,7 +587,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6315,
+      "stars": 6441,
       "language": "C++",
       "titleZh": "krisgfx9/Wireless-Device-Battery-Monitor",
       "descriptionZh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。"
@@ -588,7 +603,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14419,
+      "stars": 14714,
       "language": "Rust",
       "titleZh": "erkamyaman/rust-anything",
       "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
@@ -618,7 +633,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7387,
+      "stars": 7489,
       "language": "Python",
       "titleZh": "Hut-hzf/ung220z-tool",
       "descriptionZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。"
@@ -647,7 +662,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6514,
+      "stars": 6650,
       "language": "TypeScript",
       "titleZh": "pithings/unkernel",
       "descriptionZh": "一个真正的Linux内核，编译成WebAssembly。它在不到一秒钟的时间内即可启动到 shell。"
@@ -677,7 +692,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5669,
+      "stars": 5678,
       "language": "TypeScript",
       "titleZh": "deepseek-ai/chat-demo",
       "descriptionZh": "聊天演示"
@@ -735,7 +750,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5835,
+      "stars": 6018,
       "language": "Kotlin",
       "titleZh": "Eynnzerr/TelemetryCleaner",
       "descriptionZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块"
@@ -765,7 +780,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5068,
+      "stars": 5090,
       "language": "TypeScript",
       "titleZh": "XinaTian/MROffice",
       "descriptionZh": "MR Office 现已成为 MRNote 的一部分 → github.com/mrnote-ai/MRNote。最接近 Microsoft Office（文档、电子表格、演示文稿、PDF、代码）的开源编辑器继续在 MRNote AI 工作空间中提供：笔记本、画布、数据库、日历。Copilot 可编辑真实的 Word、Excel 和 PowerPoint 文件；MCP 适用于 Claude、ChatGPT 和 Codex。"
@@ -781,7 +796,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6203,
+      "stars": 6300,
       "language": "TypeScript",
       "titleZh": "simplexai-labs/linger",
       "descriptionZh": "Linger是一款开源的个人代理，完全在您的电脑上运行。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常电脑中，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。"
@@ -853,7 +868,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9351,
+      "stars": 9386,
       "language": "Swift",
       "titleZh": "huami1314/GestaltX",
       "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。"
@@ -869,26 +884,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12491,
+      "stars": 13159,
       "language": "JavaScript",
       "titleZh": "ersinkoc/phonebox",
       "descriptionZh": "将旧的安卓手机变成可定制的桌面面板和触摸控制面板，适用于 Windows、Linux 和 macOS。提供 124 个小部件和 30 个模板，用于系统统计、AI 编程、媒体和自动化，支持 13 种语言。USB 或配对的 Wi-Fi。无需云端。"
-    },
-    {
-      "id": "projects:JenkinWoo/sheeridVerify",
-      "kind": "project",
-      "title": "JenkinWoo/sheeridVerify",
-      "repo": "JenkinWoo/sheeridVerify",
-      "description": "暂无项目描述",
-      "url": "https://github.com/JenkinWoo/sheeridVerify",
-      "publishedAt": "2026-11-06T09:28:09Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 4970,
-      "language": "JavaScript",
-      "titleZh": "JenkinWoo/sheeridVerify",
-      "descriptionZh": "暂无项目描述"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.0.0",
@@ -1009,21 +1008,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-06T02:19:31.398Z"
+      "updatedAt": "2026-12-07T02:24:56.175Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-06T02:19:31.398Z"
+      "updatedAt": "2026-12-07T02:24:56.175Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-06T02:19:31.398Z",
+      "updatedAt": "2026-12-07T02:24:56.175Z",
       "etag": "W/\"df7acca662214cb22e7ba0ef634cc483\""
     },
     {
@@ -1031,7 +1030,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-06T02:19:31.398Z",
+      "updatedAt": "2026-12-07T02:24:56.175Z",
       "etag": "W/\"041869483973abd2aa67597e34337a13\""
     },
     {
@@ -1039,7 +1038,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-06T02:19:31.398Z",
+      "updatedAt": "2026-12-07T02:24:56.175Z",
       "etag": "W/\"560490c5e89b0f7d0ca8559e382be598\""
     },
     {
@@ -1047,19 +1046,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-06T02:19:31.398Z"
+      "updatedAt": "2026-12-07T02:24:56.175Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 0,
+    "requests": 1,
     "translated": 0,
-    "cached": 60,
-    "error": null,
-    "used": 0,
+    "cached": 59,
+    "error": "翻译服务 HTTP 429",
+    "used": 141,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-06T02:19:32.980Z"
+    "checkedAt": "2026-12-07T02:24:57.963Z"
   },
   "automation": {
     "enabled": true,
