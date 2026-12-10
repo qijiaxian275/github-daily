@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-09T02:24:55.808Z",
-  "lastAttemptAt": "2026-12-09T02:24:55.808Z",
+  "updatedAt": "2026-12-10T03:00:00.901Z",
+  "lastAttemptAt": "2026-12-10T03:00:00.901Z",
   "items": [
+    {
+      "id": "blog:https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "kind": "official",
+      "title": "GitHub availability report: November 2026",
+      "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "GitHub 可用性报告：2026 年 11 月",
+      "descriptionZh": "11 月，我们经历了五起导致 GitHub 各项服务性能下降的事件。"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "kind": "release",
+      "title": "Node.js · 2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "description": "Notable Changes [ 59423cb957 ] - (SEMVER-MINOR) crypto : add diagnostics channel for asymmetric operations (James M Snell) #68038 [ a72683bbee ] - (SEMVER-MINOR) doc : describe auditing traditional and post-quantum crypto use (James M Snell) #68038 [ b0f09ee36f ] - (SEMVER-MINOR) esm : unflag --expe",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "publishedAt": "2026-12-09T23:46:09.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "kind": "official",
+      "title": "Severity filters for GitHub Copilot code review",
+      "description": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "publishedAt": "2026-12-09T22:36:10.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot 代码评审的严重性筛选条件",
+      "descriptionZh": "现在，您可以使用新的仓库设置，选择 GitHub Copilot 代码评审在您的拉取请求中发布的评论严重程度。"
+    },
+    {
+      "id": "blog:https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "kind": "official",
+      "title": "Creative coding from algoraves to quantum computing",
+      "description": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "从算法派对到量子计算的创意编程",
+      "descriptionZh": "我们与计算艺术家兼开发者Char Stiles坐下来，讨论了不断学习而不自我设限意味着什么。"
+    },
+    {
+      "id": "blog:https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "kind": "official",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "description": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "publishedAt": "2026-12-09T17:01:50.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "GitHub 安全漏洞奖励计划 12 周年",
+      "descriptionZh": "2026年是我们漏洞奖励计划发生变化的一年。从我们有史以来最高的奖金，到围绕我们合作最多的研究人员而重组的计划，让我们回顾一下我们共同取得的成就。"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "kind": "release",
+      "title": "Node.js · 2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+      "description": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "publishedAt": "2026-12-09T08:56:45.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "kind": "release",
+      "title": "Node.js · 2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
+      "description": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "publishedAt": "2026-12-09T08:56:39.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "kind": "release",
+      "title": "Node.js · 2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+      "description": "This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "publishedAt": "2026-12-09T08:56:33.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
       "kind": "official",
@@ -11,7 +119,9 @@
       "publishedAt": "2026-12-08T22:21:55.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "Dependabot 自托管 Runner 需要 Docker 23+",
+      "descriptionZh": "自 2027 年 2 月 1 日起，使用 Docker 的自托管 Runner 上的 Dependabot 更新将需要 Docker Engine 23.0.0 或更高版本（2023 年 2 月发布）。如果您手动为……拉取 Dependabot 镜像……"
     },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
@@ -22,7 +132,9 @@
       "publishedAt": "2026-12-08T21:56:45.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "Dependabot 提醒现已在非活动存储库中暂停",
+      "descriptionZh": "GitHub 现在将关闭过去一年中未有任何活动的大多数仓库的 Dependabot 警报。这些仓库的现有警报将被存档，而非删除，您可以随时恢复。对于漏洞……"
     },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
@@ -33,7 +145,9 @@
       "publishedAt": "2026-12-08T21:56:25.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "通过 REST API 管理自定义模式试运行",
+      "descriptionZh": "您现在可以使用 REST API 启动、监控和请求取消机密扫描自定义模式的试运行。"
     },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
@@ -44,7 +158,9 @@
       "publishedAt": "2026-12-08T21:48:06.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "针对GitHub Actions工作流日志的密钥扫描现已正式推出",
+      "descriptionZh": "GitHub Actions工作流日志的密钥扫描警报现已正式推出。除了Actions已经应用的掩码之外，它们还会标记工作流日志中暴露的受支持的密钥。"
     },
     {
       "id": "blog:https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
@@ -55,7 +171,9 @@
       "publishedAt": "2026-12-08T20:06:26.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
-      "tag": "官方博客"
+      "tag": "官方博客",
+      "titleZh": "使用 gh secure 在两分钟内保护您的代码仓库",
+      "descriptionZh": "认识一下 gh secure，这是一款免费的命令行扩展，可一次性启用公共仓库的核心安全设置。"
     },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
@@ -66,7 +184,9 @@
       "publishedAt": "2026-12-08T19:32:08.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "全新光场探测器，减少 Google 误报",
+      "descriptionZh": "此更新扩展了秘密扫描的检测范围："
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.2",
@@ -83,6 +203,19 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "kind": "official",
+      "title": "GitHub Copilot in Visual Studio — November update",
+      "description": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.",
+      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "publishedAt": "2026-12-07T23:47:58.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "Visual Studio 中的 GitHub Copilot — 11 月更新",
+      "descriptionZh": "现在，您可以在 2026 年 11 月更新的 Visual Studio 中自定义 GitHub Copilot，对上下文、权限和工具有更多控制。"
+    },
+    {
       "id": "blog:https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "kind": "official",
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -91,7 +224,9 @@
       "publishedAt": "2026-12-07T16:54:29.000Z",
       "source": "GitHub Blog",
       "sourceId": "blog",
-      "tag": "官方博客"
+      "tag": "官方博客",
+      "titleZh": "Copilot Fusion：编码代理排名第一，成本仅为三分之一",
+      "descriptionZh": "Copilot Fusion 为代理编码任务的每个步骤选择模型、工作流程和推理工作。以下是我们构建它的方式，以及它如何在 Artificial Analysis 编码代理索引中排名第一。"
     },
     {
       "id": "projects:larpcity/larp",
@@ -104,9 +239,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12209,
+      "stars": 14316,
       "language": "HLSL",
-      "titleZh": "larpcity/larp"
+      "titleZh": "larpcity/larp",
+      "descriptionZh": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 到 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。"
     },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
@@ -148,32 +284,6 @@
       "descriptionZh": "Copilot使用情况指标API中的用户级1天和28天报告现已包含企业和组织的拉取请求活动。每个用户行都包含一个pull_requests对象，显示……"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-      "kind": "official",
-      "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "description": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-      "publishedAt": "2026-12-04T20:53:47.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "VS Code 中的 GitHub Copilot，2026 年 11 月发布版本",
-      "descriptionZh": "此变更日志重点介绍了 2026 年 11 月期间发布的 VS Code v1.145、v1.146、v1.147 和 v1.148 的主要更新。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-      "kind": "official",
-      "title": "Repository code coverage view is now in public preview",
-      "description": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-      "publishedAt": "2026-12-04T18:06:45.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "代码仓库代码覆盖率视图现已进入公开预览阶段",
-      "descriptionZh": "GitHub 代码质量现在为每个代码仓库提供了一个代码覆盖率视图，目前处于公开预览阶段。代码覆盖率衡量的是您的测试所执行的已报告源代码行所占的百分比。在您的代码仓库中……"
-    },
-    {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.106.1",
       "kind": "release",
       "title": "GitHub CLI 2.106.1",
@@ -211,9 +321,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14058,
+      "stars": 16057,
       "language": "Rust",
-      "titleZh": "wrong-nebula/sculta"
+      "titleZh": "wrong-nebula/sculta",
+      "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
     },
     {
       "id": "projects:mxhm11cr/WSM",
@@ -226,9 +337,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5809,
+      "stars": 6593,
       "language": "C++",
-      "titleZh": "mxhm11cr/WSM"
+      "titleZh": "mxhm11cr/WSM",
+      "descriptionZh": "在 Windows 桌面上运行 macOS 应用程序，具备后台运行时和集成的应用程序窗口。"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.1",
@@ -309,7 +421,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7746,
+      "stars": 7845,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "暂无项目描述"
@@ -407,7 +519,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6282,
+      "stars": 6494,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -423,7 +535,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6751,
+      "stars": 6883,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -443,19 +555,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "blog:https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "kind": "official",
-      "title": "These are the gifts developers will actually want",
-      "description": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.",
-      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "这些是开发人员真正想要的礼物",
-      "descriptionZh": "您要为其选购礼物的开发者尚未与您分享他们的节日心愿单？快来看看这些礼物，以及我们全周的黑色星期五折扣。"
-    },
-    {
       "id": "projects:DeadInternetStudios/100x-engineer-skill",
       "kind": "project",
       "title": "DeadInternetStudios/100x-engineer-skill",
@@ -466,9 +565,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5623,
+      "stars": 5893,
       "language": "JavaScript",
-      "titleZh": "DeadInternetStudios/100x-engineer-skill"
+      "titleZh": "DeadInternetStudios/100x-engineer-skill",
+      "descriptionZh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过形式化验证、可投入生产的代码"
     },
     {
       "id": "projects:4lwayz/portwatch-vi",
@@ -481,7 +581,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8946,
+      "stars": 9049,
       "language": "JavaScript",
       "titleZh": "4lwayz/portwatch-vi",
       "descriptionZh": "《GTA VI》能在PC上运行了吗？社区重新编译和模拟工作的实时跟踪器，每日更新。"
@@ -491,16 +591,16 @@
       "kind": "project",
       "title": "EL4CTEO/fast-anything",
       "repo": "EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "publishedAt": "2026-11-21T14:40:27Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7064,
+      "stars": 7164,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
-      "descriptionZh": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为与之前相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
+      "descriptionZh": "不要用Rust重写。重写那 5% 速度慢的代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为与之前相同。"
     },
     {
       "id": "projects:AFK-surf/xnulinux",
@@ -513,23 +613,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5967,
+      "stars": 6163,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
-    },
-    {
-      "id": "blog:https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "kind": "official",
-      "title": "The best things in open source are built together",
-      "description": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.",
-      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "开源领域最优秀的事物都是共同打造的",
-      "descriptionZh": "隆重推出 Replica 和开源无障碍框架，这是旨在促进协作和包容性的全新开源项目。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.105.0",
@@ -546,19 +633,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "blog:https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "kind": "official",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "description": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "publishedAt": "2026-11-17T18:29:29.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "维护者不需要更多的人工智能漏洞报告。他们需要的是修复。",
-      "descriptionZh": "在 Codename MDASH 试点项目中，GitHub 和微软将数千条原始 AI 发现转化为 99 份经过核查的私有报告，其中包含针对六个广泛使用的开源项目的建议修复方案。维护者已经修复了一半以上的问题。"
-    },
-    {
       "id": "projects:microsoft/FreeHand",
       "kind": "project",
       "title": "microsoft/FreeHand",
@@ -569,9 +643,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8307,
+      "stars": 9346,
       "language": "Python",
-      "titleZh": "microsoft/FreeHand"
+      "titleZh": "microsoft/FreeHand",
+      "descriptionZh": "一种将决策交给模型的代理框架：一个 Bash 工具、一个约 200 字的提示、一个由模型自行管理的上下文，以及一个用于衡量上下文、成本和时间的仪表。预设工作流有助于较弱的模型，但会拖累前沿模型；对于前沿模型，Freehand 比主流的 Harness 更好、更便宜、更快。"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
@@ -612,7 +687,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5518,
+      "stars": 5749,
       "language": "JavaScript",
       "titleZh": "WhiteBr1ck/agy-powertools",
       "descriptionZh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
@@ -628,7 +703,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6711,
+      "stars": 6860,
       "language": "C++",
       "titleZh": "krisgfx9/Wireless-Device-Battery-Monitor",
       "descriptionZh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。"
@@ -644,7 +719,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 15342,
+      "stars": 15710,
       "language": "Rust",
       "titleZh": "erkamyaman/rust-anything",
       "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
@@ -674,7 +749,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7664,
+      "stars": 7800,
       "language": "Python",
       "titleZh": "Hut-hzf/ung220z-tool",
       "descriptionZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。"
@@ -690,7 +765,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6952,
+      "stars": 7061,
       "language": "TypeScript",
       "titleZh": "pithings/unkernel",
       "descriptionZh": "一个真正的Linux内核，编译成WebAssembly。它在不到一秒钟的时间内即可启动到 shell。"
@@ -710,6 +785,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:ZiChuanLan/freebie-radar",
+      "kind": "project",
+      "title": "ZiChuanLan/freebie-radar",
+      "repo": "ZiChuanLan/freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "publishedAt": "2026-11-12T09:08:11Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5337,
+      "language": "TypeScript",
+      "titleZh": "ZiChuanLan/freebie-radar",
+      "descriptionZh": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送"
+    },
+    {
       "id": "projects:deepseek-ai/chat-demo",
       "kind": "project",
       "title": "deepseek-ai/chat-demo",
@@ -720,7 +811,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5707,
+      "stars": 5718,
       "language": "TypeScript",
       "titleZh": "deepseek-ai/chat-demo",
       "descriptionZh": "聊天演示"
@@ -740,34 +831,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v24.22.3",
-      "kind": "release",
-      "title": "Node.js · 2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
-      "description": "This is a security release. Notable Changes ( CVE-2026-123863 ) http2: release headers when a stream is removed (Matteo Collina) – High ( CVE-2026-123864 ) tls,http: prevent nested parser execution from empty writes (Matteo Collina) – High ( CVE-2026-123865 ) http2: detect streams abandoned by nghtt",
-      "url": "https://github.com/nodejs/node/releases/tag/v24.22.3",
-      "publishedAt": "2026-11-11T16:44:08.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v22.23.5",
-      "kind": "release",
-      "title": "Node.js · 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
-      "description": "This is a security release. Notable Changes ( CVE-2026-123863 ) http2: release headers when a stream is removed (Matteo Collina) – High ( CVE-2026-123864 ) tls,http: prevent nested parser execution from empty writes (Matteo Collina) – High ( CVE-2026-123865 ) http2: detect streams abandoned by nghtt",
-      "url": "https://github.com/nodejs/node/releases/tag/v22.23.5",
-      "publishedAt": "2026-11-11T16:44:03.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
       "id": "projects:Eynnzerr/TelemetryCleaner",
       "kind": "project",
       "title": "Eynnzerr/TelemetryCleaner",
@@ -778,7 +841,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6317,
+      "stars": 6477,
       "language": "Kotlin",
       "titleZh": "Eynnzerr/TelemetryCleaner",
       "descriptionZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块"
@@ -808,7 +871,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6430,
+      "stars": 6484,
       "language": "TypeScript",
       "titleZh": "simplexai-labs/linger",
       "descriptionZh": "Linger是一款开源的个人代理，完全在您的电脑上运行。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常电脑中，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。"
@@ -853,50 +916,6 @@
       "tag": "版本发布",
       "titleZh": "Vite · v8.2.5",
       "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
-      "id": "projects:huami1314/GestaltX",
-      "kind": "project",
-      "title": "huami1314/GestaltX",
-      "repo": "huami1314/GestaltX",
-      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-      "url": "https://github.com/huami1314/GestaltX",
-      "publishedAt": "2026-11-09T05:15:48Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 9445,
-      "language": "Swift",
-      "titleZh": "huami1314/GestaltX",
-      "descriptionZh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。"
-    },
-    {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.0.0",
-      "kind": "release",
-      "title": "Node.js · 2026-10-29, Version 27.0.0-alpha.0.0.0 (Alpha), @RafaelGSS",
-      "description": "Notable Changes V8 15.6 The V8 engine is updated to version 15.6.75.13, up from 14.6 in Node.js 26. Highlights: New language features enabled by default: Math.sumPrecise() , Intl.Locale.prototype.variants , Iterator.prototype.join() , Iterator.prototype.includes() , Iterator.zip() and Iterator.zipKe",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.0.0",
-      "publishedAt": "2026-10-29T18:36:37.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-10-29, Version 27.0.0-alpha.0.0.0 (Alpha), @RafaelGSS",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v26.13.0",
-      "kind": "release",
-      "title": "Node.js · 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
-      "description": "Notable Changes This release marks the transition of Node.js 26.x into Long Term Support (LTS) with the codename 'Lithium'. It will continue to receive updates through to the end of April 2029. Other than updating metadata, such as the process.release object, to reflect that the release is LTS, no f",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.13.0",
-      "publishedAt": "2026-10-28T16:57:41.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
     },
     {
@@ -990,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-09T02:24:55.808Z"
+      "updatedAt": "2026-12-10T03:00:00.901Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-09T02:24:55.808Z"
+      "updatedAt": "2026-12-10T03:00:00.901Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-09T02:24:55.808Z",
+      "updatedAt": "2026-12-10T03:00:00.901Z",
       "etag": "W/\"df7acca662214cb22e7ba0ef634cc483\""
     },
     {
@@ -1012,15 +1031,15 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-09T02:24:55.808Z",
-      "etag": "W/\"041869483973abd2aa67597e34337a13\""
+      "updatedAt": "2026-12-10T03:00:00.901Z",
+      "etag": "W/\"d6544632eb76712e09a228a20cbb10e9\""
     },
     {
       "id": "vite",
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-09T02:24:55.808Z",
+      "updatedAt": "2026-12-10T03:00:00.901Z",
       "etag": "W/\"6479559958aab5fd0f1afb49ed515c05\""
     },
     {
@@ -1028,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-09T02:24:55.808Z"
+      "updatedAt": "2026-12-10T03:00:00.901Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 1,
-    "translated": 0,
-    "cached": 41,
-    "error": "翻译服务 HTTP 429",
-    "used": 54,
+    "requests": 30,
+    "translated": 30,
+    "cached": 29,
+    "error": null,
+    "used": 3380,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-09T02:24:57.749Z"
+    "checkedAt": "2026-12-10T03:00:26.254Z"
   },
   "automation": {
     "enabled": true,
