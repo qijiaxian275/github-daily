@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-12T02:55:02.248Z",
-  "lastAttemptAt": "2026-12-12T02:55:02.248Z",
+  "updatedAt": "2026-12-13T14:25:06.067Z",
+  "lastAttemptAt": "2026-12-13T14:25:06.067Z",
   "items": [
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "kind": "official",
+      "title": "Decision models in GitHub Copilot",
+      "description": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot 中的决策模型",
+      "descriptionZh": "您现在可以通过编程方式在 Copilot SDK 和所有客户端的公开预览版中使用决策模型。"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
       "kind": "official",
@@ -11,7 +24,9 @@
       "publishedAt": "2026-12-12T00:36:06.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot 中的 GPT-6.3 Astra",
+      "descriptionZh": "GPT-6.3 Astra 是 OpenAI 的最新 Astra 模型，现已在 GitHub Copilot 中正式上线。它专为代理编码、长时间运行的任务和终端工作而设计。在早期测试中，GPT-6.3 Astra sol…"
     },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
@@ -22,7 +37,9 @@
       "publishedAt": "2026-12-12T00:11:13.000Z",
       "source": "GitHub Changelog",
       "sourceId": "changelog",
-      "tag": "产品更新"
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot 使用情况报告的改进",
+      "descriptionZh": "我们修复了一个将 Copilot 代码评审计为 Copilot 云代理活动的漏洞。我们还更改了代码评审会话的计数方式，因此现在每次评审只计一次。您可能会看到云代理活动计数……"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.107.0",
@@ -130,6 +147,22 @@
       "descriptionZh": "现在，此功能已正式推出，您可以在聊天中描述您需要的图像，并获得可用于您项目的图像文件。"
     },
     {
+      "id": "projects:51bodila/all-uncensored-ai",
+      "kind": "project",
+      "title": "51bodila/all-uncensored-ai",
+      "repo": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "publishedAt": "2026-12-10T16:25:28Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 6080,
+      "language": "Python",
+      "titleZh": "51bodila/all-uncensored-ai",
+      "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
+    },
+    {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.2",
       "kind": "release",
       "title": "Vite · v8.4.2",
@@ -198,19 +231,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "kind": "official",
-      "title": "Severity filters for GitHub Copilot code review",
-      "description": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "publishedAt": "2026-12-09T22:36:10.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub Copilot 代码评审的严重性筛选条件",
-      "descriptionZh": "现在，您可以使用新的仓库设置，选择 GitHub Copilot 代码评审在您的拉取请求中发布的评论严重程度。"
-    },
-    {
       "id": "blog:https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
       "kind": "official",
       "title": "Creative coding from algoraves to quantum computing",
@@ -247,9 +267,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8268,
+      "stars": 11034,
       "language": "C++",
-      "titleZh": "tiann/iDroid"
+      "titleZh": "tiann/iDroid",
+      "descriptionZh": "打开一个应用。您正在使用 iOS 系统。"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v26.15.0",
@@ -320,6 +341,22 @@
       "descriptionZh": "Copilot Fusion 为代理编码任务的每个步骤选择模型、工作流程和推理工作。以下是我们构建它的方式，以及它如何在 Artificial Analysis 编码代理索引中排名第一。"
     },
     {
+      "id": "projects:skuza-oss/vodka",
+      "kind": "project",
+      "title": "skuza-oss/vodka",
+      "repo": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "url": "https://github.com/skuza-oss/vodka",
+      "publishedAt": "2026-12-06T21:12:44Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 7188,
+      "language": "HLSL",
+      "titleZh": "skuza-oss/vodka",
+      "descriptionZh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
+    },
+    {
       "id": "projects:HKUDS/Game-Anything",
       "kind": "project",
       "title": "HKUDS/Game-Anything",
@@ -330,7 +367,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6242,
+      "stars": 6871,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -340,16 +377,16 @@
       "kind": "project",
       "title": "larpcity/larp",
       "repo": "larpcity/larp",
-      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "description": "LarpCity main repository.",
       "url": "https://github.com/larpcity/larp",
       "publishedAt": "2026-12-05T11:09:19Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 16141,
+      "stars": 16626,
       "language": "HLSL",
       "titleZh": "larpcity/larp",
-      "descriptionZh": "LarpCity主仓库。只读镜像：git.larpcity.xyz/larpcity/larp"
+      "descriptionZh": "LarpCity主存储库。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.106.1",
@@ -389,7 +426,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 18550,
+      "stars": 22327,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -405,7 +442,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7111,
+      "stars": 7278,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上在其各自的窗口中运行 macOS 应用。WSM 管理运行时，提供 Xcode、iOS 模拟器、USB 设备转发和桌面集成。对 macOS 27 的支持尚处于试验阶段。"
@@ -489,7 +526,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8069,
+      "stars": 8489,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "暂无项目描述"
@@ -574,7 +611,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6718,
+      "stars": 6812,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -590,7 +627,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7062,
+      "stars": 7260,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -620,7 +657,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6202,
+      "stars": 6717,
       "language": "JavaScript",
       "titleZh": "DeadInternetStudios/100x-engineer-skill",
       "descriptionZh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过形式化验证、可投入生产的代码"
@@ -630,16 +667,16 @@
       "kind": "project",
       "title": "EL4CTEO/fast-anything",
       "repo": "EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "publishedAt": "2026-11-21T14:40:27Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7285,
+      "stars": 7419,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
-      "descriptionZh": "不要用Rust重写。重写那 5% 速度慢的代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为与之前相同。"
+      "descriptionZh": "修复 5% 的慢速代码。向它提供感觉缓慢的命令：它会分析运行情况，在私有副本中尝试更改，并证明节省的时间，同时提供差异和内存成本。适用于编码代理的 CLI、MCP 服务器和插件。"
     },
     {
       "id": "projects:AFK-surf/xnulinux",
@@ -652,7 +689,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6404,
+      "stars": 6490,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
@@ -668,9 +705,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5448,
+      "stars": 5550,
       "language": "TypeScript",
-      "titleZh": "INK-Q/agy-fast"
+      "titleZh": "INK-Q/agy-fast",
+      "descriptionZh": "适用于 Google Antigravity 的非侵入式 MCP 加速器插件（CLI/桌面/IDE）：在不影响原生 UI 或差异的情况下，减少 LLM 轮次（-34%）、令牌配额（-31%）和上传流量（-40%）。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.105.0",
@@ -697,7 +735,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10523,
+      "stars": 11207,
       "language": "Python",
       "titleZh": "microsoft/FreeHand",
       "descriptionZh": "苦涩的教训，适用于代理工具：预设工作流程有助于较弱的模型，但会阻碍前沿模型的发展。Freehand 只保留一个 bash 工具、一个约 200 字的提示、一个由模型自行管理的上下文，以及一个用于衡量上下文、成本和时间的仪表，其余的都交给模型处理。"
@@ -731,6 +769,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:RMvdesi/obsidian-prism",
+      "kind": "project",
+      "title": "RMvdesi/obsidian-prism",
+      "repo": "RMvdesi/obsidian-prism",
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "publishedAt": "2026-11-17T02:50:21Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5554,
+      "language": "JavaScript",
+      "titleZh": "RMvdesi/obsidian-prism",
+      "descriptionZh": "光学用户界面、阻尼弹簧编排、512K浅水小瓶、像素吉祥物和双模式思维套件，适用于Antigravity（GPL-3.0）"
+    },
+    {
       "id": "projects:WhiteBr1ck/agy-powertools",
       "kind": "project",
       "title": "WhiteBr1ck/agy-powertools",
@@ -741,7 +795,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6123,
+      "stars": 6354,
       "language": "JavaScript",
       "titleZh": "WhiteBr1ck/agy-powertools",
       "descriptionZh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
@@ -757,7 +811,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7114,
+      "stars": 7318,
       "language": "C++",
       "titleZh": "krisgfx9/Wireless-Device-Battery-Monitor",
       "descriptionZh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。"
@@ -773,7 +827,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 16189,
+      "stars": 16456,
       "language": "Rust",
       "titleZh": "erkamyaman/rust-anything",
       "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
@@ -803,26 +857,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7987,
+      "stars": 8271,
       "language": "Python",
       "titleZh": "Hut-hzf/ung220z-tool",
       "descriptionZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。"
-    },
-    {
-      "id": "projects:pithings/unkernel",
-      "kind": "project",
-      "title": "pithings/unkernel",
-      "repo": "pithings/unkernel",
-      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-      "url": "https://github.com/pithings/unkernel",
-      "publishedAt": "2026-11-12T22:06:00Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 7268,
-      "language": "TypeScript",
-      "titleZh": "pithings/unkernel",
-      "descriptionZh": "一个真正的Linux内核，编译成WebAssembly。它在不到一秒钟的时间内即可启动到 shell。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.104.0",
@@ -837,38 +875,6 @@
       "titleZh": "GitHub CLI 2.104.0",
       "descriptionZh": "GitHub CLI 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
-    },
-    {
-      "id": "projects:ZiChuanLan/freebie-radar",
-      "kind": "project",
-      "title": "ZiChuanLan/freebie-radar",
-      "repo": "ZiChuanLan/freebie-radar",
-      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "url": "https://github.com/ZiChuanLan/freebie-radar",
-      "publishedAt": "2026-11-12T09:08:11Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5485,
-      "language": "TypeScript",
-      "titleZh": "ZiChuanLan/freebie-radar",
-      "descriptionZh": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送"
-    },
-    {
-      "id": "projects:deepseek-ai/chat-demo",
-      "kind": "project",
-      "title": "deepseek-ai/chat-demo",
-      "repo": "deepseek-ai/chat-demo",
-      "description": "Chat Demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "publishedAt": "2026-11-12T08:08:19Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5748,
-      "language": "TypeScript",
-      "titleZh": "deepseek-ai/chat-demo",
-      "descriptionZh": "聊天演示"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v26.13.1",
@@ -1003,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-12T02:55:02.248Z"
+      "updatedAt": "2026-12-13T14:25:06.067Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-12T02:55:02.248Z"
+      "updatedAt": "2026-12-13T14:25:06.067Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-12T02:55:02.248Z",
+      "updatedAt": "2026-12-13T14:25:06.067Z",
       "etag": "W/\"2f3f95933e14fc74b3d3558df6ca73cc\""
     },
     {
@@ -1025,7 +1031,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-12T02:55:02.248Z",
+      "updatedAt": "2026-12-13T14:25:06.067Z",
       "etag": "W/\"2bcc9849b02772efcc1f78a6ee2e6e89\""
     },
     {
@@ -1033,7 +1039,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-12T02:55:02.248Z",
+      "updatedAt": "2026-12-13T14:25:06.067Z",
       "etag": "W/\"6c881db12c2b61aff03ce65b8a628a1a\""
     },
     {
@@ -1041,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-12T02:55:02.248Z"
+      "updatedAt": "2026-12-13T14:25:06.067Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 1,
-    "translated": 0,
-    "cached": 54,
-    "error": "翻译服务 HTTP 429",
-    "used": 31,
+    "requests": 13,
+    "translated": 13,
+    "cached": 47,
+    "error": null,
+    "used": 1509,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-12T02:55:04.776Z"
+    "checkedAt": "2026-12-13T14:25:18.478Z"
   },
   "automation": {
     "enabled": true,
