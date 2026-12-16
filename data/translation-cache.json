@@ -1356,8 +1356,68 @@
     "a53c556bcd7c6fa994757fcff0364f01a56a598b2b0c68dcebc6818b06a22c11": {
       "text": "GitHub 包防火墙现在会根据您企业的政策检查从 PyPI 拉取的 Python 包，从而将此前仅涵盖 npm 包的保护范围扩展开来。",
       "at": "2026-12-15T20:18:19.698Z"
+    },
+    "6b6e0c7dbbcae1a1c0e1e98d8b73474f2e60533742f9f57450de64592534f167": {
+      "text": "每周定时对代码仓库进行AI扫描",
+      "at": "2026-12-16T12:20:44.227Z"
+    },
+    "8bcbecdb8adb597fba56abc90bf03da32838c580e016f1722490a2e2a4cf0943": {
+      "text": "密钥扫描新增了 Datadog 和西门子的检测器",
+      "at": "2026-12-16T12:20:45.047Z"
+    },
+    "9fa48ff4fdf881b251fd64d587962d970fa2e873e45844d6bbaeaf0d6e5280ea": {
+      "text": "按需秘密扫描扩展至 VS Code Chat",
+      "at": "2026-12-16T12:20:45.574Z"
+    },
+    "e23dc23cbb3c55ce2bca99448bd14a3012985044e7c46accbf1eafedbb37f1c7": {
+      "text": "GitHub Copilot 模型将于 2026 年 12 月 14 日弃用",
+      "at": "2026-12-16T12:20:46.163Z"
+    },
+    "525e11d8f44c4798058954681c0205d45f424258ee42126d3a3d4f8c8d9825c9": {
+      "text": "Kimi K3.1 Pro 现已在 GitHub Copilot 中上线",
+      "at": "2026-12-16T12:20:46.807Z"
+    },
+    "ad803ba18743e217bcc78484918451b11bc73a9fa677604b642bd9beaed36498": {
+      "text": "在印度和巴西拥有数据驻留的 GitHub Enterprise Cloud 现已正式推出",
+      "at": "2026-12-16T12:20:47.453Z"
+    },
+    "87f5a4c25ef3b6bf5d5acc5539210ddeada8146b2138232ebae6dc3ea0756371": {
+      "text": "GitHub Enterprise Server 3.23现已正式发布",
+      "at": "2026-12-16T12:20:48.090Z"
+    },
+    "3d79c5bca6b313dae3563eb04e6ad67701a1e68c246e5277b6cd2e058d073a56": {
+      "text": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+      "at": "2026-12-16T12:20:49.085Z"
+    },
+    "adb1cb4d6e89847a807d9ef32e57bbf463c6b84ce22173b91de836fcc1192f7e": {
+      "text": "您现在可以为代码仓库安排每周在默认分支上运行 AI 扫描，这样您就可以让扫描持续运行，而无需手动启动每次扫描。您可以在代码仓库设置中启用每周扫描……",
+      "at": "2026-12-16T12:20:50.004Z"
+    },
+    "81b2530e10ba08f8cfa8ec9681cbcb4f93bdaf7c3c2bbbf3afe13be1c1fa8dec": {
+      "text": "现在，当秘密扫描在您的代码仓库中检测到Datadog v2应用程序密钥或Siemens代码令牌时，会向您发出警报。",
+      "at": "2026-12-16T12:20:50.906Z"
+    },
+    "ec8847e9be26684519cbb79d5596eeffccad93ba191a68fa8fd0085f539ac03a": {
+      "text": "按需密钥扫描现已扩展至VS Code Chat的Copilot Harness会话，同时在Copilot CLI、Copilot应用以及受支持的Copilot SDK集成中提供现有支持。该功能仍为选择性启用……",
+      "at": "2026-12-16T12:20:51.767Z"
+    },
+    "529a86bd81ee5b354dbe52f461857cc02a8ae93a132ac620bda9c7d14feab69e": {
+      "text": "截至2026年12月14日，我们已在大多数GitHub Copilot体验中弃用以下模型，包括Copilot聊天、内联编辑、提问和代理模式以及代码补全。Claude Haiku……",
+      "at": "2026-12-16T12:20:52.698Z"
+    },
+    "ce5fd977e9f5f95ca96d8514b8f87d6b7ce9037af8fc1ade0e7aac758ddbab27": {
+      "text": "Kimi K3.1 Pro是月之暗面AI针对多步编码任务的开源模型，现已在GitHub Copilot中正式上线。",
+      "at": "2026-12-16T12:20:53.635Z"
+    },
+    "3d8c18be8dc4c7d17b424fa55d0e6bf776d93363e7228a23391943f57d254563": {
+      "text": "在巴西和印度拥有数据驻留的GitHub Enterprise Cloud现已正式推出，使GitHub Enterprise Cloud客户在选择代码和代码仓库的存储位置方面拥有更大的灵活性……",
+      "at": "2026-12-16T12:20:54.450Z"
+    },
+    "23ada11adc6233471070c1fa28df7ec9fe8912709bbf199c6042ea765d01b9c4": {
+      "text": "GitHub Enterprise Server (GHES) 3.23现已发布，并在整个平台上引入了新功能。以下是 3.23 版本的几个亮点：",
+      "at": "2026-12-16T12:20:55.131Z"
     }
   },
-  "day": "2026-12-15",
-  "used": 3002
+  "day": "2026-12-16",
+  "used": 1703
 }
