@@ -1,7 +1,125 @@
 {
-  "updatedAt": "2026-12-16T12:20:40.704Z",
-  "lastAttemptAt": "2026-12-16T12:20:40.704Z",
+  "updatedAt": "2026-12-17T07:13:56.343Z",
+  "lastAttemptAt": "2026-12-17T07:13:56.343Z",
   "items": [
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "kind": "official",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "description": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot现已在Xcode中全面推出",
+      "descriptionZh": "使用 Xcode 27.3，您无需安装 Xcode 的测试版，即可直接在 Xcode 的内置编码助手中使用 GitHub Copilot。这种集成将 Copilot 的智能编码功能带入……"
+    },
+    {
+      "id": "cli:https://github.com/cli/cli/releases/tag/v2.108.0",
+      "kind": "release",
+      "title": "GitHub CLI 2.108.0",
+      "description": "Security Two security vulnerabilities have been identified and fixed in this release. Users are advised to update gh to version v2.108.0 as soon as possible. gh codespace cp could treat a local source filename beginning with - as an scp option instead of a path. See GHSA-jxhj-jfw3-9f2v for more info",
+      "url": "https://github.com/cli/cli/releases/tag/v2.108.0",
+      "publishedAt": "2026-12-16T22:02:55.000Z",
+      "source": "GitHub CLI",
+      "sourceId": "cli",
+      "tag": "版本发布",
+      "titleZh": "GitHub CLI 2.108.0",
+      "descriptionZh": "GitHub CLI 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "kind": "official",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "description": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "publishedAt": "2026-12-16T21:58:26.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub CLI：默认情况下，新登录的令牌会过期",
+      "descriptionZh": "从 GitHub CLI 2.108 开始，当您通过浏览器中的 OAuth 设备流使用 gh auth login 登录时，GitHub CLI 将默认请求短期 OAuth 访问令牌。自 10 月起，y…"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "kind": "official",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "description": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "publishedAt": "2026-12-16T21:24:56.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "Enterprise 版团队现可支持多达 15,000 名成员",
+      "descriptionZh": "您现在可以管理访问权限，并将 GitHub Copilot 席位分配给更大的群组，而无需将其拆分到多个企业团队中。在 GitHub Enterprise Cloud 上，默认限制已从 5,00…增加至三倍。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "kind": "official",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "description": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "publishedAt": "2026-12-16T19:42:21.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "通过 REST API 将代码扫描警报分配给代理自动修复",
+      "descriptionZh": "您现在可以使用 GitHub REST API，将来自同一仓库的最多 25 个 GitHub 代码扫描警报分配给单个代理自动修复会话。这使您可以将与选择……相同的工作流程自动化。"
+    },
+    {
+      "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "kind": "official",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "description": "This step-by-step guide will help you make and improve the skills you use every day.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "如何使用评估来提高 GitHub Copilot 的有效性",
+      "descriptionZh": "本分步指南将帮助您培养和提升您每天使用的技能。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "kind": "official",
+      "title": "MCP Apps in the GitHub Copilot app",
+      "description": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "publishedAt": "2026-12-16T16:50:08.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot 应用中的 MCP 应用",
+      "descriptionZh": "您现在可以在 GitHub Copilot 应用的公开预览版中使用交互式模型上下文协议 (MCP) 应用。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+      "kind": "official",
+      "title": "New IP ranges for GitHub Enterprise Importer",
+      "description": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:",
+      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+      "publishedAt": "2026-12-16T16:11:41.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub Enterprise 导入器的全新 IP 范围",
+      "descriptionZh": "如果您已为迁移到 GitHub Enterprise Cloud 配置了允许列表，则需要添加六个新的出站 IP 范围，作为基础设施过渡的一部分："
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "kind": "official",
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "description": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying…",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "publishedAt": "2026-12-16T14:49:35.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
+      "descriptionZh": "GitHub Enterprise 所有者现在可以通过 REST API 下载最新的按使用量计费的 GitHub Enterprise Server 许可证。这让您无需访问网站或提供……即可自动检索许可证。"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
       "kind": "official",
@@ -42,58 +160,6 @@
       "descriptionZh": "按需密钥扫描现已扩展至VS Code Chat的Copilot Harness会话，同时在Copilot CLI、Copilot应用以及受支持的Copilot SDK集成中提供现有支持。该功能仍为选择性启用……"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "kind": "official",
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "description": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "publishedAt": "2026-12-15T21:59:30.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub Copilot 模型将于 2026 年 12 月 14 日弃用",
-      "descriptionZh": "截至2026年12月14日，我们已在大多数GitHub Copilot体验中弃用以下模型，包括Copilot聊天、内联编辑、提问和代理模式以及代码补全。Claude Haiku……"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "kind": "official",
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "description": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "publishedAt": "2026-12-15T21:31:11.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中上线",
-      "descriptionZh": "Kimi K3.1 Pro是月之暗面AI针对多步编码任务的开源模型，现已在GitHub Copilot中正式上线。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "kind": "official",
-      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "description": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "publishedAt": "2026-12-15T21:10:27.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "在印度和巴西拥有数据驻留的 GitHub Enterprise Cloud 现已正式推出",
-      "descriptionZh": "在巴西和印度拥有数据驻留的GitHub Enterprise Cloud现已正式推出，使GitHub Enterprise Cloud客户在选择代码和代码仓库的存储位置方面拥有更大的灵活性……"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "kind": "official",
-      "title": "GitHub Enterprise Server 3.23 is now generally available",
-      "description": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "publishedAt": "2026-12-15T20:55:08.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub Enterprise Server 3.23现已正式发布",
-      "descriptionZh": "GitHub Enterprise Server (GHES) 3.23现已发布，并在整个平台上引入了新功能。以下是 3.23 版本的几个亮点："
-    },
-    {
       "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "kind": "official",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -105,45 +171,6 @@
       "tag": "官方博客",
       "titleZh": "GitHub Copilot Fusion如何节省编写代理任务的精力",
       "descriptionZh": "在与微软 AI for Good Lab 的一项新分析中，Copilot Fusion 在每次尝试中使用的能量比 Terminal-Bench 4.1 的第二名估计少 41%。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "kind": "official",
-      "title": "GitHub Copilot now supports computer use in cloud sessions",
-      "description": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "publishedAt": "2026-12-15T15:42:40.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub Copilot现已支持在云会话中使用计算机",
-      "descriptionZh": "现在，您可以要求 GitHub Copilot 在云中运行、测试和调试应用程序，而无需在您的计算机上进行设置。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-      "kind": "official",
-      "title": "Pull request artifacts are now in public preview",
-      "description": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n…",
-      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-      "publishedAt": "2026-12-15T15:42:40.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "拉取请求构件现已进入公开预览阶段",
-      "descriptionZh": "拉取请求现在有一个“工件”选项卡，这是供人员、应用程序和代理附加有关变更的分析、演示和其他类型的交互式证据的专用位置。拉取请求工件是……"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-      "kind": "official",
-      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-      "description": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-      "publishedAt": "2026-12-15T15:42:40.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "云端客服代表合并功能增加了审核修正功能，并简化了上线流程",
-      "descriptionZh": "借助 Agent Merge，Copilot 会监视您的拉取请求，并自动修复阻碍合并的障碍，从而使拉取请求更快地合并。Agent Merge 可在云端使用，并且……"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.4",
@@ -170,7 +197,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 13322,
+      "stars": 21165,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
@@ -241,7 +268,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7077,
+      "stars": 7195,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
@@ -338,7 +365,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14425,
+      "stars": 14919,
       "language": "C++",
       "titleZh": "tiann/iDroid",
       "descriptionZh": "打开一个应用。您正在使用 iOS 系统。"
@@ -422,7 +449,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11932,
+      "stars": 12663,
       "language": "HLSL",
       "titleZh": "skuza-oss/vodka",
       "descriptionZh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
@@ -438,7 +465,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7966,
+      "stars": 8105,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -481,7 +508,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 29275,
+      "stars": 30401,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -497,7 +524,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8329,
+      "stars": 9269,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -513,7 +540,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7567,
+      "stars": 7607,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用程序，并支持 Xcode、iOS 模拟器和桌面集成。对 macOS 27 的支持尚处于试验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases"
@@ -574,19 +601,6 @@
       "descriptionZh": "Copilot 代码审查如何结合独立 AI 审查人员，以更少的干扰发现更多漏洞。"
     },
     {
-      "id": "blog:https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "kind": "official",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
-      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "私人漏洞报告正在重塑 GitHub 上的开源安全",
-      "descriptionZh": "越来越多的代码仓库正在开辟漏洞报告的私有渠道，而研究人员正在创纪录地使用这一渠道。以下是数据向我们揭示的有关采用情况、响应时间、公告元数据和未来工作的信息。"
-    },
-    {
       "id": "projects:nvdriver/nvdriver",
       "kind": "project",
       "title": "nvdriver/nvdriver",
@@ -597,7 +611,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8947,
+      "stars": 9216,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性"
@@ -613,7 +627,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9792,
+      "stars": 10232,
       "language": "Python",
       "titleZh": "gary23w/f-ck_data_brokers",
       "descriptionZh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。"
@@ -685,7 +699,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7031,
+      "stars": 7074,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -701,7 +715,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11367,
+      "stars": 12085,
       "language": "Rust",
       "titleZh": "rokartur/rscode",
       "descriptionZh": "使用 Rust 重建的 Visual Studio Code"
@@ -717,7 +731,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8649,
+      "stars": 8772,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -747,7 +761,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7435,
+      "stars": 7559,
       "language": "JavaScript",
       "titleZh": "DeadInternetStudios/100x-engineer-skill",
       "descriptionZh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过形式化验证、可投入生产的代码"
@@ -763,7 +777,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7663,
+      "stars": 7686,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
       "descriptionZh": "修复 5% 的慢速代码。向它提供感觉缓慢的命令：它会分析运行情况，在私有副本中尝试更改，并证明节省的时间，同时提供差异和内存成本。适用于编码代理的 CLI、MCP 服务器和插件。"
@@ -779,10 +793,26 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6598,
+      "stars": 6625,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
+    },
+    {
+      "id": "projects:INK-Q/agy-fast",
+      "kind": "project",
+      "title": "INK-Q/agy-fast",
+      "repo": "INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "publishedAt": "2026-11-19T04:58:46Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5839,
+      "language": "TypeScript",
+      "titleZh": "INK-Q/agy-fast",
+      "descriptionZh": "适用于 Google Antigravity 的非侵入式 MCP 加速器插件（CLI/桌面/IDE）：在不影响原生 UI 或差异的情况下，减少 LLM 轮次（-34%）、令牌配额（-31%）和上传流量（-40%）。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.105.0",
@@ -799,6 +829,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:Lemxy/WinRust",
+      "kind": "project",
+      "title": "Lemxy/WinRust",
+      "repo": "Lemxy/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "url": "https://github.com/Lemxy/WinRust",
+      "publishedAt": "2026-11-17T14:27:06Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5830,
+      "language": "Rust",
+      "titleZh": "Lemxy/WinRust",
+      "descriptionZh": "用 Rust 编写的 Windows 外壳替换程序：任务栏、文件管理器、NTFS 搜索、任务管理器、磁盘清理工具。一个安装程序 EXE。"
+    },
+    {
       "id": "projects:microsoft/FreeHand",
       "kind": "project",
       "title": "microsoft/FreeHand",
@@ -809,7 +855,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12460,
+      "stars": 12681,
       "language": "Python",
       "titleZh": "microsoft/FreeHand",
       "descriptionZh": "苦涩的教训，适用于代理工具：预设工作流程有助于较弱的模型，但会阻碍前沿模型的发展。Freehand 只保留一个 bash 工具、一个约 200 字的提示、一个由模型自行管理的上下文，以及一个用于衡量上下文、成本和时间的仪表，其余的都交给模型处理。"
@@ -843,52 +889,20 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:WhiteBr1ck/agy-powertools",
+      "id": "projects:RMvdesi/obsidian-prism",
       "kind": "project",
-      "title": "WhiteBr1ck/agy-powertools",
-      "repo": "WhiteBr1ck/agy-powertools",
-      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "url": "https://github.com/WhiteBr1ck/agy-powertools",
-      "publishedAt": "2026-11-16T21:35:31Z",
+      "title": "RMvdesi/obsidian-prism",
+      "repo": "RMvdesi/obsidian-prism",
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "publishedAt": "2026-11-17T02:50:21Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6665,
+      "stars": 5792,
       "language": "JavaScript",
-      "titleZh": "WhiteBr1ck/agy-powertools",
-      "descriptionZh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板"
-    },
-    {
-      "id": "projects:krisgfx9/Wireless-Device-Battery-Monitor",
-      "kind": "project",
-      "title": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "publishedAt": "2026-11-16T19:28:29Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 7599,
-      "language": "C++",
-      "titleZh": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "descriptionZh": "在 Windows 10/11 任务栏上显示无线鼠标、耳机（含麦克风）、键盘和控制器的电量。轻量级托盘应用程序，无需供应商软件。支持罗技、雷蛇、赛睿、海盗船、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。"
-    },
-    {
-      "id": "projects:erkamyaman/rust-anything",
-      "kind": "project",
-      "title": "erkamyaman/rust-anything",
-      "repo": "erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "publishedAt": "2026-11-16T12:10:36Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 16998,
-      "language": "Rust",
-      "titleZh": "erkamyaman/rust-anything",
-      "descriptionZh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+      "titleZh": "RMvdesi/obsidian-prism",
+      "descriptionZh": "光学用户界面、阻尼弹簧编排、512K浅水小瓶、像素吉祥物和双模式思维套件，适用于Antigravity（GPL-3.0）"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
@@ -987,20 +1001,6 @@
       "titleZh": "GitHub CLI 2.103.0",
       "descriptionZh": "GitHub CLI 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
-    },
-    {
-      "id": "cli:https://github.com/cli/cli/releases/tag/v2.102.1",
-      "kind": "release",
-      "title": "GitHub CLI 2.102.1",
-      "description": "What's Changed Dependencies chore(deps): bump Go toolchain from 1.27.1 to 1.27.3 and golang.org/x/net from 0.58.0 to 0.60.0 Full Changelog : v2.102.0...v2.102.1",
-      "url": "https://github.com/cli/cli/releases/tag/v2.102.1",
-      "publishedAt": "2026-10-20T19:42:03.000Z",
-      "source": "GitHub CLI",
-      "sourceId": "cli",
-      "tag": "版本发布",
-      "titleZh": "GitHub CLI 2.102.1",
-      "descriptionZh": "GitHub CLI 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
     }
   ],
   "sources": [
@@ -1009,29 +1009,29 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-16T12:20:40.704Z"
+      "updatedAt": "2026-12-17T07:13:56.343Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-16T12:20:40.704Z"
+      "updatedAt": "2026-12-17T07:13:56.343Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-16T12:20:40.704Z",
-      "etag": "W/\"2f3f95933e14fc74b3d3558df6ca73cc\""
+      "updatedAt": "2026-12-17T07:13:56.343Z",
+      "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
       "id": "node",
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-16T12:20:40.704Z",
+      "updatedAt": "2026-12-17T07:13:56.343Z",
       "etag": "W/\"2bcc9849b02772efcc1f78a6ee2e6e89\""
     },
     {
@@ -1039,7 +1039,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-16T12:20:40.704Z",
+      "updatedAt": "2026-12-17T07:13:56.343Z",
       "etag": "W/\"0025b642ad4dfa45252fa907b051b677\""
     },
     {
@@ -1047,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-16T12:20:40.704Z"
+      "updatedAt": "2026-12-17T07:13:56.343Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 15,
-    "translated": 15,
-    "cached": 45,
+    "requests": 17,
+    "translated": 17,
+    "cached": 43,
     "error": null,
-    "used": 1703,
+    "used": 1873,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-16T12:20:55.131Z"
+    "checkedAt": "2026-12-17T07:14:11.818Z"
   },
   "automation": {
     "enabled": true,

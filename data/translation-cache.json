@@ -1416,8 +1416,76 @@
     "23ada11adc6233471070c1fa28df7ec9fe8912709bbf199c6042ea765d01b9c4": {
       "text": "GitHub Enterprise Server (GHES) 3.23现已发布，并在整个平台上引入了新功能。以下是 3.23 版本的几个亮点：",
       "at": "2026-12-16T12:20:55.131Z"
+    },
+    "fba17a1d4cbf2ba62be28bff5565d240b2fec97feb6e4102874cc63076bb6c23": {
+      "text": "GitHub Copilot现已在Xcode中全面推出",
+      "at": "2026-12-17T07:13:59.128Z"
+    },
+    "c41b748aefd1d15e12ff94c0c79b5100eadd518983e72b26c197fdbc5f3a0191": {
+      "text": "GitHub CLI：默认情况下，新登录的令牌会过期",
+      "at": "2026-12-17T07:13:59.971Z"
+    },
+    "c13dd6210f0f7fb351b61bb9ddcfa4dbb41ee9c32b071549e6b667cc36ac66ea": {
+      "text": "Enterprise 版团队现可支持多达 15,000 名成员",
+      "at": "2026-12-17T07:14:00.803Z"
+    },
+    "e18800b01cb676a278155e2ccd58b85aa00258955628f0da27bf48384f187bd3": {
+      "text": "通过 REST API 将代码扫描警报分配给代理自动修复",
+      "at": "2026-12-17T07:14:01.530Z"
+    },
+    "711878d1d9a12fa1d7860cef820384f6c42f48649567cc562eb5213d0e2ab86d": {
+      "text": "如何使用评估来提高 GitHub Copilot 的有效性",
+      "at": "2026-12-17T07:14:02.257Z"
+    },
+    "5feee13442f17a466b23918d0c58057d21f13e5c906a8dfca737acc856a56906": {
+      "text": "GitHub Copilot 应用中的 MCP 应用",
+      "at": "2026-12-17T07:14:02.817Z"
+    },
+    "a03264f8a2813a0259e26f87f031511032ac2a899a70af07ca16f5fb03a95a76": {
+      "text": "GitHub Enterprise 导入器的全新 IP 范围",
+      "at": "2026-12-17T07:14:03.383Z"
+    },
+    "8d97ec9400628f24432f7b3e94a44a7707fc763143ec450f04e50a9ef5ec3d74": {
+      "text": "使用 REST API 下载 GitHub Enterprise Server 许可证",
+      "at": "2026-12-17T07:14:04.116Z"
+    },
+    "b9a477314ed6e1cf707341a8fc9eb8cc55c76db218ddc1f51430afe9df4bef84": {
+      "text": "用 Rust 编写的 Windows 外壳替换程序：任务栏、文件管理器、NTFS 搜索、任务管理器、磁盘清理工具。一个安装程序 EXE。",
+      "at": "2026-12-17T07:14:04.873Z"
+    },
+    "977f086801cb72fbb584cf953d77242e27321ab04dfe451d2f716d28163eecc6": {
+      "text": "使用 Xcode 27.3，您无需安装 Xcode 的测试版，即可直接在 Xcode 的内置编码助手中使用 GitHub Copilot。这种集成将 Copilot 的智能编码功能带入……",
+      "at": "2026-12-17T07:14:05.688Z"
+    },
+    "f8e2aedaf1a888929df3455d42c709bc81d27c20931778af6ff7bbc127f6f957": {
+      "text": "从 GitHub CLI 2.108 开始，当您通过浏览器中的 OAuth 设备流使用 gh auth login 登录时，GitHub CLI 将默认请求短期 OAuth 访问令牌。自 10 月起，y…",
+      "at": "2026-12-17T07:14:06.774Z"
+    },
+    "40a37711a9b9998213b8e7927a165cb176c4a61a8e25fa6143bf01256c1d07ac": {
+      "text": "您现在可以管理访问权限，并将 GitHub Copilot 席位分配给更大的群组，而无需将其拆分到多个企业团队中。在 GitHub Enterprise Cloud 上，默认限制已从 5,00…增加至三倍。",
+      "at": "2026-12-17T07:14:07.712Z"
+    },
+    "c3cd67eb6dd6258e8fd7ad0310aaea865d93fe20224b27c7c28f072078de727e": {
+      "text": "您现在可以使用 GitHub REST API，将来自同一仓库的最多 25 个 GitHub 代码扫描警报分配给单个代理自动修复会话。这使您可以将与选择……相同的工作流程自动化。",
+      "at": "2026-12-17T07:14:08.615Z"
+    },
+    "3297e66d8df876f06a7b2710ab0a801fcf88c757029c55f0fb26d5481ef9953f": {
+      "text": "本分步指南将帮助您培养和提升您每天使用的技能。",
+      "at": "2026-12-17T07:14:09.224Z"
+    },
+    "ed4efceff3d040293d7d845321e053254fdfae24ff606c307864134414de269c": {
+      "text": "您现在可以在 GitHub Copilot 应用的公开预览版中使用交互式模型上下文协议 (MCP) 应用。",
+      "at": "2026-12-17T07:14:10.152Z"
+    },
+    "0c0534d9d2ed026d005f0ebcff3db2657fd19d1f746e6c5a0200887e9d8256c3": {
+      "text": "如果您已为迁移到 GitHub Enterprise Cloud 配置了允许列表，则需要添加六个新的出站 IP 范围，作为基础设施过渡的一部分：",
+      "at": "2026-12-17T07:14:10.939Z"
+    },
+    "daa71f6648ee988f3194b79285796fabd22b6bb2942f78e6d0740472629949bc": {
+      "text": "GitHub Enterprise 所有者现在可以通过 REST API 下载最新的按使用量计费的 GitHub Enterprise Server 许可证。这让您无需访问网站或提供……即可自动检索许可证。",
+      "at": "2026-12-17T07:14:11.818Z"
     }
   },
-  "day": "2026-12-16",
-  "used": 1703
+  "day": "2026-12-17",
+  "used": 1873
 }
