@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2026-12-17T07:13:56.343Z",
-  "lastAttemptAt": "2026-12-17T07:13:56.343Z",
+  "updatedAt": "2026-12-18T06:32:00.362Z",
+  "lastAttemptAt": "2026-12-18T06:32:00.362Z",
   "items": [
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "kind": "official",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "description": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "Copilot 使用指标中的 VS Code 代理计数已更正",
+      "descriptionZh": "我们修复了 Copilot 使用指标中的一个漏洞，该漏洞会将 Visual Studio Code 中的 Copilot 代理活动重复计数。您的开发人员的实际 Copilot 使用情况没有变化。只有计数方式发生了变化。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "kind": "official",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "description": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "GitHub Copilot 应用版本现已在使用情况指标 API 中提供",
+      "descriptionZh": "您现在可以在“按用户 Copilot 使用情况指标报告”中查看为每个用户记录的最新 Copilot 应用版本。"
+    },
+    {
+      "id": "blog:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "kind": "official",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "description": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "GitHub Copilot Fusion如何选择模型，以及GitHub Copilot日的其他问题",
+      "descriptionZh": "获取GitHub Copilot Day上您最关心问题的答案，包括Copilot Fusion如何选择模型、如何微调代码评审、如何构建自动化以及如何使人工智能成本保持可预测性。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "kind": "official",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "description": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "publishedAt": "2026-12-17T21:38:38.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "使用 GitHub MCP 服务器列出 GitHub 代码质量发现项",
+      "descriptionZh": "GitHub MCP 服务器现已包含 list_code_quality_findings 工具，因此您的 AI 代理可以在不先查找发现编号的情况下，在代码仓库中查找和分流 GitHub 代码质量发现。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "kind": "official",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "description": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "publishedAt": "2026-12-17T20:17:50.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "从拉取请求概览中重新运行检查并管理评审",
+      "descriptionZh": "您现在可以从新的“拉取请求概览”页面重新运行失败的检查，并更轻松地管理审核。"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "kind": "official",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "description": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "使用配置文件在云中自定义 GitHub Copilot",
+      "descriptionZh": "现在，您可以将个人技能、自定义代理和自定义指令推送到您的 dotfiles 仓库，从而将它们带入云端的 Copilot。您的自定义设置会跟随您跨云会话……"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+      "kind": "release",
+      "title": "Node.js · 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+      "description": "Notable Changes [ 192428e58a ] - crypto : update root certificates to NSS 3.134 (Node.js GitHub Bot) #68239 [ 20ab07c2c6 ] - doc : add inoway46 to collaborators (Yuya Inoue) #68280 [ 749324307d ] - (SEMVER-MINOR) permission : propagate drops to default workers (Paolo Insogna) #68181 [ 417396adf4 ] -",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+      "publishedAt": "2026-12-17T17:28:51.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "kind": "official",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "description": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "publishedAt": "2026-12-17T16:46:51.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "秘密风险评估现已显示企业公开泄露情况",
+      "descriptionZh": "现在，即使您的企业没有使用GitHub Secret Protection，您也可以在密钥风险评估中查看GitHub公共监控为您的企业归属了多少个密钥。此功能……"
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "kind": "official",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "description": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "publishedAt": "2026-12-17T16:20:31.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "在您启用 GitHub 代码质量检查之前，系统会先进行计费",
+      "descriptionZh": "在 GitHub Team 和 GitHub Enterprise Cloud 上，您现在需要为您的组织或企业设置账单，才能在私有或内部仓库上启用 GitHub 代码质量。此检查会保留现有……"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v26.15.1",
+      "kind": "release",
+      "title": "Node.js · 2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+      "description": "Commits [ e849f9ed85 ] - benchmark : throw on invalid type in fs and webstorage (Minho Yoo) #66647 [ 89056a33fd ] - buffer : use typed arrays for 64-bit BigInt accessors (Gürgün Dayıoğlu) #67549 [ dc62ea4d7c ] - buffer : share search range logic between indexOf implementations (James M Snell) #67495",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
+      "publishedAt": "2026-12-17T15:17:57.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
       "kind": "official",
@@ -56,19 +188,6 @@
       "descriptionZh": "您现在可以管理访问权限，并将 GitHub Copilot 席位分配给更大的群组，而无需将其拆分到多个企业团队中。在 GitHub Enterprise Cloud 上，默认限制已从 5,00…增加至三倍。"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-      "kind": "official",
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "description": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…",
-      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-      "publishedAt": "2026-12-16T19:42:21.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "通过 REST API 将代码扫描警报分配给代理自动修复",
-      "descriptionZh": "您现在可以使用 GitHub REST API，将来自同一仓库的最多 25 个 GitHub 代码扫描警报分配给单个代理自动修复会话。这使您可以将与选择……相同的工作流程自动化。"
-    },
-    {
       "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "kind": "official",
       "title": "How to use evals to make GitHub Copilot more effective",
@@ -80,84 +199,6 @@
       "tag": "官方博客",
       "titleZh": "如何使用评估来提高 GitHub Copilot 的有效性",
       "descriptionZh": "本分步指南将帮助您培养和提升您每天使用的技能。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "kind": "official",
-      "title": "MCP Apps in the GitHub Copilot app",
-      "description": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "publishedAt": "2026-12-16T16:50:08.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub Copilot 应用中的 MCP 应用",
-      "descriptionZh": "您现在可以在 GitHub Copilot 应用的公开预览版中使用交互式模型上下文协议 (MCP) 应用。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-      "kind": "official",
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "description": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:",
-      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-      "publishedAt": "2026-12-16T16:11:41.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub Enterprise 导入器的全新 IP 范围",
-      "descriptionZh": "如果您已为迁移到 GitHub Enterprise Cloud 配置了允许列表，则需要添加六个新的出站 IP 范围，作为基础设施过渡的一部分："
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
-      "kind": "official",
-      "title": "Download GitHub Enterprise Server licenses with the REST API",
-      "description": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying…",
-      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
-      "publishedAt": "2026-12-16T14:49:35.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-      "descriptionZh": "GitHub Enterprise 所有者现在可以通过 REST API 下载最新的按使用量计费的 GitHub Enterprise Server 许可证。这让您无需访问网站或提供……即可自动检索许可证。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-      "kind": "official",
-      "title": "Weekly scheduled AI scans for repositories",
-      "description": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings…",
-      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-      "publishedAt": "2026-12-16T11:50:25.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "每周定时对代码仓库进行AI扫描",
-      "descriptionZh": "您现在可以为代码仓库安排每周在默认分支上运行 AI 扫描，这样您就可以让扫描持续运行，而无需手动启动每次扫描。您可以在代码仓库设置中启用每周扫描……"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "kind": "official",
-      "title": "Secret scanning adds detectors for Datadog and Siemens",
-      "description": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "publishedAt": "2026-12-16T02:20:04.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "密钥扫描新增了 Datadog 和西门子的检测器",
-      "descriptionZh": "现在，当秘密扫描在您的代码仓库中检测到Datadog v2应用程序密钥或Siemens代码令牌时，会向您发出警报。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "kind": "official",
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "description": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "publishedAt": "2026-12-16T02:12:13.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "按需秘密扫描扩展至 VS Code Chat",
-      "descriptionZh": "按需密钥扫描现已扩展至VS Code Chat的Copilot Harness会话，同时在Copilot CLI、Copilot应用以及受支持的Copilot SDK集成中提供现有支持。该功能仍为选择性启用……"
     },
     {
       "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -197,10 +238,26 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 21165,
+      "stars": 27195,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
+    },
+    {
+      "id": "projects:saadkamal/opensky",
+      "kind": "project",
+      "title": "saadkamal/opensky",
+      "repo": "saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "url": "https://github.com/saadkamal/opensky",
+      "publishedAt": "2026-12-14T22:23:08Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5062,
+      "language": "JavaScript",
+      "titleZh": "saadkamal/opensky",
+      "descriptionZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.3",
@@ -268,7 +325,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7195,
+      "stars": 7605,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
@@ -365,7 +422,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14919,
+      "stars": 15748,
       "language": "C++",
       "titleZh": "tiann/iDroid",
       "descriptionZh": "打开一个应用。您正在使用 iOS 系统。"
@@ -449,7 +506,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12663,
+      "stars": 13468,
       "language": "HLSL",
       "titleZh": "skuza-oss/vodka",
       "descriptionZh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
@@ -465,7 +522,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8105,
+      "stars": 8262,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -508,7 +565,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 30401,
+      "stars": 31578,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -524,7 +581,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9269,
+      "stars": 10527,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -540,7 +597,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7607,
+      "stars": 7765,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用程序，并支持 Xcode、iOS 模拟器和桌面集成。对 macOS 27 的支持尚处于试验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases"
@@ -588,19 +645,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "kind": "official",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "publishedAt": "2026-11-30T17:30:00.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "更多代理，更少盲点：GitHub Copilot 代码审查内部揭秘",
-      "descriptionZh": "Copilot 代码审查如何结合独立 AI 审查人员，以更少的干扰发现更多漏洞。"
-    },
-    {
       "id": "projects:nvdriver/nvdriver",
       "kind": "project",
       "title": "nvdriver/nvdriver",
@@ -611,7 +655,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9216,
+      "stars": 9366,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性"
@@ -627,7 +671,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10232,
+      "stars": 10518,
       "language": "Python",
       "titleZh": "gary23w/f-ck_data_brokers",
       "descriptionZh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。"
@@ -689,6 +733,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:Reukix/Reloc",
+      "kind": "project",
+      "title": "Reukix/Reloc",
+      "repo": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc",
+      "publishedAt": "2026-11-25T17:29:48Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5588,
+      "language": "Swift",
+      "titleZh": "Reukix/Reloc",
+      "descriptionZh": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)"
+    },
+    {
       "id": "projects:nexu-io/opengame",
       "kind": "project",
       "title": "nexu-io/opengame",
@@ -699,7 +759,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7074,
+      "stars": 7159,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -715,7 +775,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12085,
+      "stars": 12951,
       "language": "Rust",
       "titleZh": "rokartur/rscode",
       "descriptionZh": "使用 Rust 重建的 Visual Studio Code"
@@ -731,7 +791,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8772,
+      "stars": 8875,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -751,6 +811,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:baidu/Unlimited-SVG",
+      "kind": "project",
+      "title": "baidu/Unlimited-SVG",
+      "repo": "baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "publishedAt": "2026-11-25T03:33:15Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5642,
+      "language": "Python",
+      "titleZh": "baidu/Unlimited-SVG",
+      "descriptionZh": "无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中"
+    },
+    {
       "id": "projects:DeadInternetStudios/100x-engineer-skill",
       "kind": "project",
       "title": "DeadInternetStudios/100x-engineer-skill",
@@ -761,7 +837,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7559,
+      "stars": 7713,
       "language": "JavaScript",
       "titleZh": "DeadInternetStudios/100x-engineer-skill",
       "descriptionZh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过形式化验证、可投入生产的代码"
@@ -777,7 +853,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7686,
+      "stars": 7810,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
       "descriptionZh": "修复 5% 的慢速代码。向它提供感觉缓慢的命令：它会分析运行情况，在私有副本中尝试更改，并证明节省的时间，同时提供差异和内存成本。适用于编码代理的 CLI、MCP 服务器和插件。"
@@ -793,7 +869,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6625,
+      "stars": 6665,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
@@ -809,7 +885,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5839,
+      "stars": 5908,
       "language": "TypeScript",
       "titleZh": "INK-Q/agy-fast",
       "descriptionZh": "适用于 Google Antigravity 的非侵入式 MCP 加速器插件（CLI/桌面/IDE）：在不影响原生 UI 或差异的情况下，减少 LLM 轮次（-34%）、令牌配额（-31%）和上传流量（-40%）。"
@@ -829,52 +905,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:Lemxy/WinRust",
-      "kind": "project",
-      "title": "Lemxy/WinRust",
-      "repo": "Lemxy/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "url": "https://github.com/Lemxy/WinRust",
-      "publishedAt": "2026-11-17T14:27:06Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5830,
-      "language": "Rust",
-      "titleZh": "Lemxy/WinRust",
-      "descriptionZh": "用 Rust 编写的 Windows 外壳替换程序：任务栏、文件管理器、NTFS 搜索、任务管理器、磁盘清理工具。一个安装程序 EXE。"
-    },
-    {
-      "id": "projects:microsoft/FreeHand",
-      "kind": "project",
-      "title": "microsoft/FreeHand",
-      "repo": "microsoft/FreeHand",
-      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-      "url": "https://github.com/microsoft/FreeHand",
-      "publishedAt": "2026-11-17T09:07:41Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 12681,
-      "language": "Python",
-      "titleZh": "microsoft/FreeHand",
-      "descriptionZh": "苦涩的教训，适用于代理工具：预设工作流程有助于较弱的模型，但会阻碍前沿模型的发展。Freehand 只保留一个 bash 工具、一个约 200 字的提示、一个由模型自行管理的上下文，以及一个用于衡量上下文、成本和时间的仪表，其余的都交给模型处理。"
-    },
-    {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
-      "kind": "release",
-      "title": "Node.js · 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
-      "description": "Notable Changes [ 33d4e6c73a ] - (SEMVER-MINOR) child_process : add subprocess.timedOut (Marco) #66639 [ edc7ec4a77 ] - (SEMVER-MINOR) crypto : make X.509 inspection guards explicit (Filip Skokan) #67245 [ 0882e9729b ] - (SEMVER-MINOR) crypto : add X.509 generation with CSR support (Filip Skokan) #6",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
-      "publishedAt": "2026-11-17T08:40:42.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
       "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.1",
       "kind": "release",
       "title": "Node.js · 2026-11-16, Version 27.0.0-alpha.0.1.1 (Alpha), @aduh95",
@@ -887,22 +917,6 @@
       "titleZh": "Node.js · 2026-11-16, Version 27.0.0-alpha.0.1.1 (Alpha), @aduh95",
       "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
-    },
-    {
-      "id": "projects:RMvdesi/obsidian-prism",
-      "kind": "project",
-      "title": "RMvdesi/obsidian-prism",
-      "repo": "RMvdesi/obsidian-prism",
-      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-      "url": "https://github.com/RMvdesi/obsidian-prism",
-      "publishedAt": "2026-11-17T02:50:21Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5792,
-      "language": "JavaScript",
-      "titleZh": "RMvdesi/obsidian-prism",
-      "descriptionZh": "光学用户界面、阻尼弹簧编排、512K浅水小瓶、像素吉祥物和双模式思维套件，适用于Antigravity（GPL-3.0）"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
@@ -930,20 +944,6 @@
       "tag": "版本发布",
       "titleZh": "GitHub CLI 2.104.0",
       "descriptionZh": "GitHub CLI 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v26.13.1",
-      "kind": "release",
-      "title": "Node.js · 2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
-      "description": "This is a security release. Notable Changes ( CVE-2026-123863 ) http2: release headers when a stream is removed (Matteo Collina) – High ( CVE-2026-123864 ) tls,http: prevent nested parser execution from empty writes (Matteo Collina) – High ( CVE-2026-123865 ) http2: detect streams abandoned by nghtt",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
-      "publishedAt": "2026-11-11T16:44:25.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
     },
     {
@@ -1009,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-17T07:13:56.343Z"
+      "updatedAt": "2026-12-18T06:32:00.362Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-17T07:13:56.343Z"
+      "updatedAt": "2026-12-18T06:32:00.362Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-17T07:13:56.343Z",
+      "updatedAt": "2026-12-18T06:32:00.362Z",
       "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
@@ -1031,15 +1031,15 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-17T07:13:56.343Z",
-      "etag": "W/\"2bcc9849b02772efcc1f78a6ee2e6e89\""
+      "updatedAt": "2026-12-18T06:32:00.362Z",
+      "etag": "W/\"9be95c6ea535615baf86d9f19955c6d7\""
     },
     {
       "id": "vite",
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-17T07:13:56.343Z",
+      "updatedAt": "2026-12-18T06:32:00.362Z",
       "etag": "W/\"0025b642ad4dfa45252fa907b051b677\""
     },
     {
@@ -1047,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-17T07:13:56.343Z"
+      "updatedAt": "2026-12-18T06:32:00.362Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 17,
-    "translated": 17,
-    "cached": 43,
+    "requests": 18,
+    "translated": 18,
+    "cached": 42,
     "error": null,
-    "used": 1873,
+    "used": 2127,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-17T07:14:11.818Z"
+    "checkedAt": "2026-12-18T06:32:18.273Z"
   },
   "automation": {
     "enabled": true,

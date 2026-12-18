@@ -1484,8 +1484,80 @@
     "daa71f6648ee988f3194b79285796fabd22b6bb2942f78e6d0740472629949bc": {
       "text": "GitHub Enterprise 所有者现在可以通过 REST API 下载最新的按使用量计费的 GitHub Enterprise Server 许可证。这让您无需访问网站或提供……即可自动检索许可证。",
       "at": "2026-12-17T07:14:11.818Z"
+    },
+    "c1d1971d26f0ab055ed1c75a27b197ea6d686dad71706a846a8e6c9cafde0b10": {
+      "text": "Copilot 使用指标中的 VS Code 代理计数已更正",
+      "at": "2026-12-18T06:32:02.987Z"
+    },
+    "d9c9fa5f1ec4781d8c770daee8b2246ace133a7939f808b910ac9912aabf26cb": {
+      "text": "GitHub Copilot 应用版本现已在使用情况指标 API 中提供",
+      "at": "2026-12-18T06:32:04.141Z"
+    },
+    "7702884c8b009926d8965898b456271148956f693557e500bc2ae3aae5c47535": {
+      "text": "GitHub Copilot Fusion如何选择模型，以及GitHub Copilot日的其他问题",
+      "at": "2026-12-18T06:32:04.735Z"
+    },
+    "e97077449d333bddeecf5d2e1faca14f24704b825cc7c6971b4b0c259298af02": {
+      "text": "使用 GitHub MCP 服务器列出 GitHub 代码质量发现项",
+      "at": "2026-12-18T06:32:05.339Z"
+    },
+    "b590f55efe4d9321a34cfa3558d3fba40b74ff442f1f08646fee7711d6af188d": {
+      "text": "从拉取请求概览中重新运行检查并管理评审",
+      "at": "2026-12-18T06:32:05.986Z"
+    },
+    "15fed499598bfc287ba3b328fc1bd0f5d49e3fb9ba8a7785e53ae52baecf089f": {
+      "text": "使用配置文件在云中自定义 GitHub Copilot",
+      "at": "2026-12-18T06:32:06.614Z"
+    },
+    "e714e70cc992b4eeb240c5a68cb5c7891668e31e8c4a877888be0467a86a09de": {
+      "text": "秘密风险评估现已显示企业公开泄露情况",
+      "at": "2026-12-18T06:32:09.165Z"
+    },
+    "cbf8fdd0d1634d0fc9e1a501115f151dc5d60bdac68a824f02b7daaef5fca52d": {
+      "text": "在您启用 GitHub 代码质量检查之前，系统会先进行计费",
+      "at": "2026-12-18T06:32:10.609Z"
+    },
+    "3587eb24d1b4dce747d36272f0438404353ed6c7c27e75ec0cbc44b57edd10fa": {
+      "text": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+      "at": "2026-12-18T06:32:11.274Z"
+    },
+    "11680f191c603cd97756ed2d57b8723ace3a489fcf18fe5319f51ff3798caf41": {
+      "text": "无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中",
+      "at": "2026-12-18T06:32:12.010Z"
+    },
+    "a33dc9861c9586c65dc06de8d5bb4754a92a86ae609f06fd0901eda59fea6680": {
+      "text": "我们修复了 Copilot 使用指标中的一个漏洞，该漏洞会将 Visual Studio Code 中的 Copilot 代理活动重复计数。您的开发人员的实际 Copilot 使用情况没有变化。只有计数方式发生了变化。",
+      "at": "2026-12-18T06:32:12.778Z"
+    },
+    "2facca5207c4c83c67576912c22ec66bf911e289b96aa9a7412c9afbb5fa455e": {
+      "text": "您现在可以在“按用户 Copilot 使用情况指标报告”中查看为每个用户记录的最新 Copilot 应用版本。",
+      "at": "2026-12-18T06:32:13.550Z"
+    },
+    "eb67e8b423cd4a87f3000994c502bf4d604b74c44cdf86fed00f9b27ee96f0a7": {
+      "text": "获取GitHub Copilot Day上您最关心问题的答案，包括Copilot Fusion如何选择模型、如何微调代码评审、如何构建自动化以及如何使人工智能成本保持可预测性。",
+      "at": "2026-12-18T06:32:14.502Z"
+    },
+    "6f8b2a481a6db767ebe3de7b56a5fc2d9287d099531524d51af8be55417bd792": {
+      "text": "GitHub MCP 服务器现已包含 list_code_quality_findings 工具，因此您的 AI 代理可以在不先查找发现编号的情况下，在代码仓库中查找和分流 GitHub 代码质量发现。",
+      "at": "2026-12-18T06:32:15.293Z"
+    },
+    "acc08723a1849fde6f24f72924e658fc3cd11dd92ffc97e50d13920943cc4687": {
+      "text": "您现在可以从新的“拉取请求概览”页面重新运行失败的检查，并更轻松地管理审核。",
+      "at": "2026-12-18T06:32:15.956Z"
+    },
+    "09b4177c443659f0ded061dfe9375372b8204cc9db3df880eb35a8b782f863b1": {
+      "text": "现在，您可以将个人技能、自定义代理和自定义指令推送到您的 dotfiles 仓库，从而将它们带入云端的 Copilot。您的自定义设置会跟随您跨云会话……",
+      "at": "2026-12-18T06:32:16.758Z"
+    },
+    "dff8e4d4ac8586934350d64e09466ec80c352761dd85ff63f453bdc0aeb0243b": {
+      "text": "现在，即使您的企业没有使用GitHub Secret Protection，您也可以在密钥风险评估中查看GitHub公共监控为您的企业归属了多少个密钥。此功能……",
+      "at": "2026-12-18T06:32:17.477Z"
+    },
+    "42e578616233f4d56d7354eb10a5e84b53abeaa98df4e3a64703ea94ff3e3e65": {
+      "text": "在 GitHub Team 和 GitHub Enterprise Cloud 上，您现在需要为您的组织或企业设置账单，才能在私有或内部仓库上启用 GitHub 代码质量。此检查会保留现有……",
+      "at": "2026-12-18T06:32:18.273Z"
     }
   },
-  "day": "2026-12-17",
-  "used": 1873
+  "day": "2026-12-18",
+  "used": 2127
 }
