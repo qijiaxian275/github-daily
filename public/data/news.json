@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T06:09:26.550Z",
-  "lastAttemptAt": "2026-12-19T06:09:26.550Z",
+  "updatedAt": "2026-12-20T06:14:36.458Z",
+  "lastAttemptAt": "2026-12-20T06:14:36.458Z",
   "items": [
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
@@ -197,10 +197,26 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11964,
+      "stars": 21996,
       "language": "Rust",
       "titleZh": "anthropics/rattle",
       "descriptionZh": "暂无项目描述"
+    },
+    {
+      "id": "projects:jonathanmuller/NoModem",
+      "kind": "project",
+      "title": "jonathanmuller/NoModem",
+      "repo": "jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-17T08:51:46Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 6046,
+      "language": "C",
+      "titleZh": "jonathanmuller/NoModem",
+      "descriptionZh": "5美元的ESP32-S3上的LTE：无调制解调器芯片，无SIM卡。Wi-Fi 无线电将成为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.108.0",
@@ -267,7 +283,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 31345,
+      "stars": 34365,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
@@ -283,7 +299,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 5810,
+      "stars": 6288,
       "language": "JavaScript",
       "titleZh": "saadkamal/opensky",
       "descriptionZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
@@ -315,6 +331,22 @@
       "titleZh": "Vite · create-vite@9.4.1",
       "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
+    },
+    {
+      "id": "projects:ACE-Music/ACE-Music-V1-Flash",
+      "kind": "project",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "publishedAt": "2026-12-11T04:21:45Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 5826,
+      "language": "Python",
+      "titleZh": "ACE-Music/ACE-Music-V1-Flash",
+      "descriptionZh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.107.0",
@@ -354,7 +386,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7992,
+      "stars": 8163,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
@@ -451,7 +483,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 16441,
+      "stars": 17216,
       "language": "C++",
       "titleZh": "tiann/iDroid",
       "descriptionZh": "打开一个应用。您正在使用 iOS 系统。"
@@ -535,7 +567,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14211,
+      "stars": 15150,
       "language": "HLSL",
       "titleZh": "skuza-oss/vodka",
       "descriptionZh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
@@ -551,7 +583,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8417,
+      "stars": 8583,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -581,7 +613,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 32488,
+      "stars": 33349,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -597,7 +629,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11264,
+      "stars": 11879,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -613,7 +645,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7910,
+      "stars": 8028,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用程序，并支持 Xcode、iOS 模拟器和桌面集成。对 macOS 27 的支持尚处于试验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases"
@@ -671,7 +703,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9493,
+      "stars": 9624,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性"
@@ -687,7 +719,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10708,
+      "stars": 10897,
       "language": "Python",
       "titleZh": "gary23w/f-ck_data_brokers",
       "descriptionZh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。"
@@ -759,7 +791,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7218,
+      "stars": 7285,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -775,7 +807,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 13531,
+      "stars": 13870,
       "language": "Rust",
       "titleZh": "rokartur/rscode",
       "descriptionZh": "使用 Rust 重建的 Visual Studio Code"
@@ -791,7 +823,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8932,
+      "stars": 9057,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -811,22 +843,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:baidu/Unlimited-SVG",
-      "kind": "project",
-      "title": "baidu/Unlimited-SVG",
-      "repo": "baidu/Unlimited-SVG",
-      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG",
-      "publishedAt": "2026-11-25T03:33:15Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5729,
-      "language": "Python",
-      "titleZh": "baidu/Unlimited-SVG",
-      "descriptionZh": "无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中"
-    },
-    {
       "id": "projects:DeadInternetStudios/100x-engineer-skill",
       "kind": "project",
       "title": "DeadInternetStudios/100x-engineer-skill",
@@ -837,7 +853,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7914,
+      "stars": 8128,
       "language": "JavaScript",
       "titleZh": "DeadInternetStudios/100x-engineer-skill",
       "descriptionZh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过形式化验证、可投入生产的代码"
@@ -853,7 +869,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7901,
+      "stars": 7972,
       "language": "Rust",
       "titleZh": "EL4CTEO/fast-anything",
       "descriptionZh": "找出哪里速度慢，在私有副本中测试修复方案，并通过差异和内存成本来证明节省的时间。适用于编码代理的 CLI、MCP 服务器和插件。"
@@ -869,26 +885,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6689,
+      "stars": 6704,
       "language": "C",
       "titleZh": "AFK-surf/xnulinux",
       "descriptionZh": "XNU 作为 Linux 中的可加载内核模块（适用于 arm64 Linux 的 macOS 兼容层）"
-    },
-    {
-      "id": "projects:INK-Q/agy-fast",
-      "kind": "project",
-      "title": "INK-Q/agy-fast",
-      "repo": "INK-Q/agy-fast",
-      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "url": "https://github.com/INK-Q/agy-fast",
-      "publishedAt": "2026-11-19T04:58:46Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 5964,
-      "language": "TypeScript",
-      "titleZh": "INK-Q/agy-fast",
-      "descriptionZh": "适用于 Google Antigravity 的非侵入式 MCP 加速器插件（CLI/桌面/IDE）：在不影响原生 UI 或差异的情况下，减少 LLM 轮次（-34%）、令牌配额（-31%）和上传流量（-40%）。"
     },
     {
       "id": "cli:https://github.com/cli/cli/releases/tag/v2.105.0",
@@ -1009,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-19T06:09:26.550Z"
+      "updatedAt": "2026-12-20T06:14:36.458Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-19T06:09:26.550Z"
+      "updatedAt": "2026-12-20T06:14:36.458Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-19T06:09:26.550Z",
+      "updatedAt": "2026-12-20T06:14:36.458Z",
       "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
@@ -1031,7 +1031,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-19T06:09:26.550Z",
+      "updatedAt": "2026-12-20T06:14:36.458Z",
       "etag": "W/\"9be95c6ea535615baf86d9f19955c6d7\""
     },
     {
@@ -1039,7 +1039,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-19T06:09:26.550Z",
+      "updatedAt": "2026-12-20T06:14:36.458Z",
       "etag": "W/\"0025b642ad4dfa45252fa907b051b677\""
     },
     {
@@ -1047,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-19T06:09:26.550Z"
+      "updatedAt": "2026-12-20T06:14:36.458Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 13,
-    "translated": 13,
-    "cached": 46,
+    "requests": 2,
+    "translated": 2,
+    "cached": 58,
     "error": null,
-    "used": 1399,
+    "used": 365,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-19T06:09:38.228Z"
+    "checkedAt": "2026-12-20T06:14:40.363Z"
   },
   "automation": {
     "enabled": true,

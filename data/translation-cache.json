@@ -1608,8 +1608,16 @@
     "fec5c3d65e00a017bee9996ba5217ae2c34d0907e042fbb8d86f0224a01b732e": {
       "text": "您现在可以通过企业设置控制您的团队是否可以在GitHub Mobile中使用GitHub Copilot。该策略现已正式发布。",
       "at": "2026-12-19T06:09:38.227Z"
+    },
+    "bea661cbcc74bdebc25f5f26a6da520e3ffd05f555223f9a0ea93737c3d4b00a": {
+      "text": "5美元的ESP32-S3上的LTE：无调制解调器芯片，无SIM卡。Wi-Fi 无线电将成为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。",
+      "at": "2026-12-20T06:14:39.195Z"
+    },
+    "25d7801828bb3c85f931c512c6a9e0041dfa35c95736e08bae47ad395ad2e00a": {
+      "text": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+      "at": "2026-12-20T06:14:40.363Z"
     }
   },
-  "day": "2026-12-19",
-  "used": 1399
+  "day": "2026-12-20",
+  "used": 365
 }
