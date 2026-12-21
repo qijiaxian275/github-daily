@@ -1616,8 +1616,16 @@
     "25d7801828bb3c85f931c512c6a9e0041dfa35c95736e08bae47ad395ad2e00a": {
       "text": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
       "at": "2026-12-20T06:14:40.363Z"
+    },
+    "f54669a43543fbcb456a219b9ab8ca2ac8ee629781a193dc1e6b903cdd9da72d": {
+      "text": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic, PBC 以外所有人的 MIT 式宽松条款",
+      "at": "2026-12-21T07:14:01.256Z"
+    },
+    "7f38779cafc29744b3b6b87ee240a503bade3289b4bb3db5f5a40575f7c7c975": {
+      "text": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases",
+      "at": "2026-12-21T07:14:02.209Z"
     }
   },
-  "day": "2026-12-20",
-  "used": 365
+  "day": "2026-12-21",
+  "used": 329
 }
