@@ -1,7 +1,102 @@
 {
-  "updatedAt": "2026-12-22T07:30:21.978Z",
-  "lastAttemptAt": "2026-12-22T07:30:21.978Z",
+  "updatedAt": "2026-12-23T07:12:16.205Z",
+  "lastAttemptAt": "2026-12-23T07:12:16.205Z",
   "items": [
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "kind": "official",
+      "title": "Secret scanning adds a detector for Confluent",
+      "description": "This update expands secret scanning's detection coverage:",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "publishedAt": "2026-12-22T17:07:53.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "“密钥扫描”为 Confluent 添加了检测器",
+      "descriptionZh": "此更新扩展了秘密扫描的检测范围："
+    },
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "kind": "official",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "description": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "publishedAt": "2026-12-22T17:03:34.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新",
+      "titleZh": "公共监控功能可针对通用模式添加提醒",
+      "descriptionZh": "在您企业的“公开监控”视图中，您现在可以看到与特定提供商无关的密钥（例如私钥和数据库连接字符串）的警报。"
+    },
+    {
+      "id": "blog:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "kind": "official",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "description": "This is a first step toward a self-improving analytics agent.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "如果您的数据分析代理能够在请求之间学习，会怎么样？",
+      "descriptionZh": "这是迈向自我改进型分析代理的第一步。"
+    },
+    {
+      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.5",
+      "kind": "release",
+      "title": "Vite · v8.4.5",
+      "description": "Features css: support es2026 build target for lightningcss ( #24533 ) ( 530dcb2 ) Bug Fixes build: close result on watch errors ( #24226 ) ( 3626087 ) build: skip directories when locating license files (fix #24526 ) ( #24530 ) ( e7606b8 ) css: preserve bare query flags during stylesheet HMR ( #2449",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+      "publishedAt": "2026-12-22T10:44:25.000Z",
+      "source": "Vite",
+      "sourceId": "vite",
+      "tag": "版本发布",
+      "titleZh": "Vite · v8.4.5",
+      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "vite:https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
+      "kind": "release",
+      "title": "Vite · plugin-legacy@6.1.2",
+      "description": "Please refer to CHANGELOG.md for details.",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%406.1.2",
+      "publishedAt": "2026-12-22T10:41:38.000Z",
+      "source": "Vite",
+      "sourceId": "vite",
+      "tag": "版本发布",
+      "titleZh": "Vite · plugin-legacy@6.1.2",
+      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "vite:https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
+      "kind": "release",
+      "title": "Vite · plugin-legacy@8.2.7",
+      "description": "Bug Fixes legacy: avoid DOM clobbering ( #24561 ) ( 061db53 )",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
+      "publishedAt": "2026-12-22T10:39:51.000Z",
+      "source": "Vite",
+      "sourceId": "vite",
+      "tag": "版本发布",
+      "titleZh": "Vite · plugin-legacy@8.2.7",
+      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
+    {
+      "id": "vite:https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
+      "kind": "release",
+      "title": "Vite · plugin-legacy@7.2.2",
+      "description": "Please refer to CHANGELOG.md for details.",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%407.2.2",
+      "publishedAt": "2026-12-22T10:38:08.000Z",
+      "source": "Vite",
+      "sourceId": "vite",
+      "tag": "版本发布",
+      "titleZh": "Vite · plugin-legacy@7.2.2",
+      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
     {
       "id": "changelog:https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
       "kind": "official",
@@ -122,20 +217,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.5",
-      "kind": "release",
-      "title": "Vite · v8.4.5",
-      "description": "Features css: support es2026 build target for lightningcss ( #24533 ) ( 530dcb2 ) Bug Fixes build: close result on watch errors ( #24226 ) ( 3626087 ) build: skip directories when locating license files (fix #24526 ) ( #24530 ) ( e7606b8 ) css: preserve bare query flags during stylesheet HMR ( #2449",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
-      "publishedAt": "2026-12-21T08:22:18.000Z",
-      "source": "Vite",
-      "sourceId": "vite",
-      "tag": "版本发布",
-      "titleZh": "Vite · v8.4.5",
-      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
       "id": "projects:the-shop/mitnc",
       "kind": "project",
       "title": "the-shop/mitnc",
@@ -146,7 +227,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 20443,
+      "stars": 22543,
       "language": "未标注",
       "titleZh": "the-shop/mitnc",
       "descriptionZh": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic, PBC 以外所有人的 MIT 式宽松条款"
@@ -204,32 +285,6 @@
       "descriptionZh": "了解如何配置高级设置中的选项，并添加自定义 CodeQL 查询。"
     },
     {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "kind": "official",
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "description": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "publishedAt": "2026-12-18T13:37:18.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "AI 扫描新增了针对弱加密和经典加密的警报",
-      "descriptionZh": "您现在可以使用 GitHub 代码扫描中的 AI 扫描功能来扫描代码仓库，以发现弱加密算法并为迁移到后量子加密算法 (PQC) 作好准备。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "kind": "official",
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "description": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "publishedAt": "2026-12-18T13:32:36.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "针对 GitHub Mobile 版 Copilot 的单独政策",
-      "descriptionZh": "您现在可以通过企业设置控制您的团队是否可以在GitHub Mobile中使用GitHub Copilot。该策略现已正式发布。"
-    },
-    {
       "id": "blog:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "kind": "official",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -281,7 +336,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 30403,
+      "stars": 31807,
       "language": "Rust",
       "titleZh": "anthropics/rattle",
       "descriptionZh": "暂无项目描述"
@@ -297,7 +352,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9939,
+      "stars": 10729,
       "language": "C",
       "titleZh": "jonathanmuller/NoModem",
       "descriptionZh": "5美元的ESP32-S3上的LTE：无调制解调器芯片，无SIM卡。Wi-Fi 无线电将成为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。"
@@ -340,7 +395,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6421,
+      "stars": 6950,
       "language": "JavaScript",
       "titleZh": "azakhary/humanoit",
       "descriptionZh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。"
@@ -383,7 +438,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 39050,
+      "stars": 40669,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
@@ -399,7 +454,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7182,
+      "stars": 7568,
       "language": "JavaScript",
       "titleZh": "saadkamal/opensky",
       "descriptionZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
@@ -443,7 +498,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7569,
+      "stars": 7840,
       "language": "Python",
       "titleZh": "ACE-Music/ACE-Music-V1-Flash",
       "descriptionZh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
@@ -486,24 +541,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8365,
+      "stars": 8436,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
-    },
-    {
-      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.2",
-      "kind": "release",
-      "title": "Vite · v8.4.2",
-      "description": "Features allow @vitejs/devtools 0.9 as peer deps ( #24289 ) ( 54307dd ) cli: plugin name on cli startup errors ( #24309 ) ( f728a5f ) Bug Fixes deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update rolldown-related dependencies ( #24341 ) ( 4d017ed ) scanner: scan imports in Sv",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-      "publishedAt": "2026-12-10T10:40:36.000Z",
-      "source": "Vite",
-      "sourceId": "vite",
-      "tag": "版本发布",
-      "titleZh": "Vite · v8.4.2",
-      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
     },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5",
@@ -560,33 +601,20 @@
       "descriptionZh": "我们与计算艺术家兼开发者Char Stiles坐下来，讨论了不断学习而不自我设限意味着什么。"
     },
     {
-      "id": "blog:https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "kind": "official",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "description": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "publishedAt": "2026-12-09T17:01:50.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "GitHub 安全漏洞奖励计划 12 周年",
-      "descriptionZh": "2026年是我们漏洞奖励计划发生变化的一年。从我们有史以来最高的奖金，到围绕我们合作最多的研究人员而重组的计划，让我们回顾一下我们共同取得的成就。"
-    },
-    {
       "id": "projects:tiann/iDroid",
       "kind": "project",
       "title": "tiann/iDroid",
       "repo": "tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "url": "https://github.com/tiann/iDroid",
       "publishedAt": "2026-12-09T12:52:57Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 18419,
+      "stars": 19303,
       "language": "C++",
       "titleZh": "tiann/iDroid",
-      "descriptionZh": "打开一个应用。您正在使用 iOS 系统。"
+      "descriptionZh": "在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需Root，无需模拟。"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v26.15.0",
@@ -631,22 +659,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:skuza-oss/vodka",
-      "kind": "project",
-      "title": "skuza-oss/vodka",
-      "repo": "skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "url": "https://github.com/skuza-oss/vodka",
-      "publishedAt": "2026-12-06T21:12:44Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 17458,
-      "language": "HLSL",
-      "titleZh": "skuza-oss/vodka",
-      "descriptionZh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9"
-    },
-    {
       "id": "projects:HKUDS/Game-Anything",
       "kind": "project",
       "title": "HKUDS/Game-Anything",
@@ -657,7 +669,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8934,
+      "stars": 9084,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -687,7 +699,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 35496,
+      "stars": 36346,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -703,7 +715,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 13150,
+      "stars": 13721,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Linux），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -719,24 +731,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8185,
+      "stars": 8297,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases"
-    },
-    {
-      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.1",
-      "kind": "release",
-      "title": "Vite · v8.4.1",
-      "description": "Features css: declare style module sizes to Rolldown ( #24230 ) ( b7462b4 ) types: expose ResolvedEnvironmentOptions ( #24285 ) ( e0954f2 ) Bug Fixes deps: update @polka/compression to 1.0.0-next.28 ( #24267 ) ( 14c7399 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update ro",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
-      "publishedAt": "2026-12-02T03:21:59.000Z",
-      "source": "Vite",
-      "sourceId": "vite",
-      "tag": "版本发布",
-      "titleZh": "Vite · v8.4.1",
-      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v24.23.0",
@@ -777,7 +775,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9898,
+      "stars": 10021,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性"
@@ -793,24 +791,10 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11259,
+      "stars": 11425,
       "language": "Python",
       "titleZh": "gary23w/f-ck_data_brokers",
       "descriptionZh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。"
-    },
-    {
-      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.0",
-      "kind": "release",
-      "title": "Vite · v8.4.0",
-      "description": "Features add plugin name to hook errors ( #24107 ) ( 40475e5 ) add plugin name to module hook errors ( #24151 ) ( e1e1ac8 ) add environment.addSafeModule ( #23974 ) ( e0fe98a ) add server.fs.strict: 'extended' ( #23972 ) ( e4babd7 ) build: include worker chunks in manifest ( #23699 ) ( bc6e03c ) bui",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
-      "publishedAt": "2026-11-26T11:05:04.000Z",
-      "source": "Vite",
-      "sourceId": "vite",
-      "tag": "版本发布",
-      "titleZh": "Vite · v8.4.0",
-      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
@@ -851,7 +835,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7429,
+      "stars": 7501,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -867,7 +851,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 14621,
+      "stars": 15084,
       "language": "Rust",
       "titleZh": "rokartur/rscode",
       "descriptionZh": "使用 Rust 重建的 Visual Studio Code"
@@ -883,10 +867,26 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9359,
+      "stars": 9416,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
+    },
+    {
+      "id": "projects:baidu/Unlimited-SVG",
+      "kind": "project",
+      "title": "baidu/Unlimited-SVG",
+      "repo": "baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "publishedAt": "2026-11-25T03:33:15Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 6004,
+      "language": "Python",
+      "titleZh": "baidu/Unlimited-SVG",
+      "descriptionZh": "无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中"
     },
     {
       "id": "projects:DeadInternetStudios/100x-engineer-skill",
@@ -899,7 +899,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8882,
+      "stars": 9112,
       "language": "JavaScript",
       "titleZh": "DeadInternetStudios/100x-engineer-skill",
       "descriptionZh": "100x 是一款由前 Cursor 工程师开发的技能，可将提示转换为经过形式化验证、可投入生产的代码"
@@ -1009,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-22T07:30:21.978Z"
+      "updatedAt": "2026-12-23T07:12:16.205Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-22T07:30:21.978Z"
+      "updatedAt": "2026-12-23T07:12:16.205Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-22T07:30:21.978Z",
+      "updatedAt": "2026-12-23T07:12:16.205Z",
       "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
@@ -1031,7 +1031,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-22T07:30:21.978Z",
+      "updatedAt": "2026-12-23T07:12:16.205Z",
       "etag": "W/\"9be95c6ea535615baf86d9f19955c6d7\""
     },
     {
@@ -1039,27 +1039,27 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-22T07:30:21.978Z",
-      "etag": "W/\"88e5ab15caae200a0f884f183e3ac98f\""
+      "updatedAt": "2026-12-23T07:12:16.205Z",
+      "etag": "W/\"d5dab8a936fee22a41edf2bacda053fe\""
     },
     {
       "id": "projects",
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-22T07:30:21.978Z"
+      "updatedAt": "2026-12-23T07:12:16.205Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 16,
-    "translated": 16,
-    "cached": 44,
+    "requests": 6,
+    "translated": 6,
+    "cached": 54,
     "error": null,
-    "used": 1636,
+    "used": 516,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-22T07:30:34.839Z"
+    "checkedAt": "2026-12-23T07:12:22.609Z"
   },
   "automation": {
     "enabled": true,
