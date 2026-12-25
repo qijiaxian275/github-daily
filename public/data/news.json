@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-24T07:23:30.977Z",
-  "lastAttemptAt": "2026-12-24T07:23:30.977Z",
+  "updatedAt": "2026-12-25T07:38:53.404Z",
+  "lastAttemptAt": "2026-12-25T07:38:53.404Z",
   "items": [
+    {
+      "id": "changelog:https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "kind": "official",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "description": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "publishedAt": "2026-12-24T19:35:18.000Z",
+      "source": "GitHub Changelog",
+      "sourceId": "changelog",
+      "tag": "产品更新"
+    },
+    {
+      "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0",
+      "kind": "release",
+      "title": "Vite · v8.5.0-beta.0",
+      "description": "Features add experimental.importAttributes ( #24466 ) ( bc4e364 ) add renderBundle hook support ( #24461 ) ( 0554df9 ) add import attributes support in build and optimize deps ( #24467 ) ( 3197086 ) build: implement renderBuiltUrl hook ( #24443 ) ( 59c950e ) client: add copy error button to overlay ",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0",
+      "publishedAt": "2026-12-24T11:07:08.000Z",
+      "source": "Vite",
+      "sourceId": "vite",
+      "tag": "版本发布",
+      "titleZh": "Vite · v8.5.0-beta.0",
+      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
     {
       "id": "vite:https://github.com/vitejs/vite/releases/tag/v8.4.6",
       "kind": "release",
@@ -268,7 +293,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 23696,
+      "stars": 24348,
       "language": "未标注",
       "titleZh": "the-shop/mitnc",
       "descriptionZh": "MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic, PBC 以外所有人的 MIT 式宽松条款"
@@ -285,19 +310,6 @@
       "tag": "产品更新",
       "titleZh": "GitHub Copilot 模型将于 2026 年 12 月 18 日弃用",
       "descriptionZh": "截至今日（2026年12月18日），我们已在所有GitHub Copilot体验（包括Copilot聊天、内联编辑、提问和代理模式以及代码补全）中弃用以下模型。"
-    },
-    {
-      "id": "changelog:https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "kind": "official",
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "description": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "publishedAt": "2026-12-18T19:13:01.000Z",
-      "source": "GitHub Changelog",
-      "sourceId": "changelog",
-      "tag": "产品更新",
-      "titleZh": "GitHub 应用现在将 Actions 工作流视为凭据",
-      "descriptionZh": "作为我们持续加强GitHub Actions安全性的工作的一部分，GitHub应用引入了对GitHub Actions工作流的工作负载联合支持，目前处于公开预览阶段。受信任的工作流可以……"
     },
     {
       "id": "blog:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
@@ -364,7 +376,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 32594,
+      "stars": 33073,
       "language": "Rust",
       "titleZh": "anthropics/rattle",
       "descriptionZh": "暂无项目描述"
@@ -380,7 +392,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11100,
+      "stars": 11421,
       "language": "C",
       "titleZh": "jonathanmuller/NoModem",
       "descriptionZh": "5美元的ESP32-S3上的LTE：无调制解调器芯片，无SIM卡。Wi-Fi 无线电将成为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。"
@@ -423,7 +435,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7333,
+      "stars": 7661,
       "language": "JavaScript",
       "titleZh": "azakhary/humanoit",
       "descriptionZh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。"
@@ -466,7 +478,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 41978,
+      "stars": 43028,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
@@ -482,7 +494,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7938,
+      "stars": 8260,
       "language": "JavaScript",
       "titleZh": "saadkamal/opensky",
       "descriptionZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
@@ -502,20 +514,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "vite:https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
-      "kind": "release",
-      "title": "Vite · create-vite@9.4.1",
-      "description": "Bug Fixes create-vite: type the Svelte JS mount target ( #24351 ) ( 2b68154 ) deps: update all non-major dependencies ( #24252 ) ( 781d558 ) deps: update all non-major dependencies ( #24335 ) ( 98c7103 ) deps: update all non-major dependencies ( #24431 ) ( 694a698 ) deps: update rolldown-related dep",
-      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
-      "publishedAt": "2026-12-14T09:25:00.000Z",
-      "source": "Vite",
-      "sourceId": "vite",
-      "tag": "版本发布",
-      "titleZh": "Vite · create-vite@9.4.1",
-      "descriptionZh": "Vite 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
       "id": "projects:anomalyco/blood",
       "kind": "project",
       "title": "anomalyco/blood",
@@ -526,7 +524,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8024,
+      "stars": 10165,
       "language": "C",
       "titleZh": "anomalyco/blood",
       "descriptionZh": "一种快得离谱的语言，可用于构建任何东西。"
@@ -542,7 +540,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7843,
+      "stars": 8042,
       "language": "Python",
       "titleZh": "ACE-Music/ACE-Music-V1-Flash",
       "descriptionZh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
@@ -585,7 +583,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8558,
+      "stars": 8619,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
@@ -641,7 +639,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 20177,
+      "stars": 20792,
       "language": "C++",
       "titleZh": "tiann/iDroid",
       "descriptionZh": "在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需Root，无需模拟。"
@@ -699,7 +697,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 6217,
+      "stars": 6457,
       "language": "Rust",
       "titleZh": "sai2fast/zword",
       "descriptionZh": "专为AI代理构建的反向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。"
@@ -715,7 +713,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9207,
+      "stars": 9335,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -745,7 +743,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 37056,
+      "stars": 37801,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -761,7 +759,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 15527,
+      "stars": 16443,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Linux），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -777,7 +775,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8383,
+      "stars": 8474,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases"
@@ -821,7 +819,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10140,
+      "stars": 10308,
       "language": "Rust",
       "titleZh": "nvdriver/nvdriver",
       "descriptionZh": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原厂 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性"
@@ -837,7 +835,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 11581,
+      "stars": 11750,
       "language": "Python",
       "titleZh": "gary23w/f-ck_data_brokers",
       "descriptionZh": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代您向数据经纪商发送退出和删除请求。"
@@ -881,7 +879,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7570,
+      "stars": 7694,
       "language": "TypeScript",
       "titleZh": "nexu-io/opengame",
       "descriptionZh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。"
@@ -897,7 +895,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 15624,
+      "stars": 15973,
       "language": "Rust",
       "titleZh": "rokartur/rscode",
       "descriptionZh": "使用 Rust 重建的 Visual Studio Code"
@@ -913,7 +911,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9453,
+      "stars": 9503,
       "language": "Assembly",
       "titleZh": "alesha-pro/llm.asm",
       "descriptionZh": "超越Linux、CUDA和操作系统：在单块RTX 3090上运行Qwen4-35B-A3B的裸机UEFI Ring-0自进化AI操作系统，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。"
@@ -1009,21 +1007,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-24T07:23:30.977Z"
+      "updatedAt": "2026-12-25T07:38:53.404Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-24T07:23:30.977Z"
+      "updatedAt": "2026-12-25T07:38:53.404Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-24T07:23:30.977Z",
+      "updatedAt": "2026-12-25T07:38:53.404Z",
       "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
@@ -1031,7 +1029,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-24T07:23:30.977Z",
+      "updatedAt": "2026-12-25T07:38:53.404Z",
       "etag": "W/\"f39563d5b07fa11125e9c6ca5196d2e4\""
     },
     {
@@ -1039,27 +1037,27 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-24T07:23:30.977Z",
-      "etag": "W/\"bffc6fc8012eef04c6fb73d0b3583b54\""
+      "updatedAt": "2026-12-25T07:38:53.404Z",
+      "etag": "W/\"93741b2e5b40484ed676730697f94139\""
     },
     {
       "id": "projects",
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-24T07:23:30.977Z"
+      "updatedAt": "2026-12-25T07:38:53.404Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 3,
-    "translated": 3,
-    "cached": 57,
-    "error": null,
-    "used": 235,
+    "requests": 1,
+    "translated": 0,
+    "cached": 58,
+    "error": "翻译服务 HTTP 429",
+    "used": 58,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-24T07:23:35.442Z"
+    "checkedAt": "2026-12-25T07:38:55.261Z"
   },
   "automation": {
     "enabled": true,
