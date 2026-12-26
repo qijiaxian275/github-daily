@@ -1724,8 +1724,28 @@
     "967cc6d91e79e55f3d0412ad7182ec4739e40725eebbb3bda0b4bd9c295091c0": {
       "text": "专为AI代理构建的反向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。",
       "at": "2026-12-24T07:23:35.441Z"
+    },
+    "b2baf30f69140e3e020496ee8e127ecf65579d6fa942e146f9c6e24b1945acf4": {
+      "text": "Copilot for JetBrains 中的自动化 cron 触发器等功能",
+      "at": "2026-12-26T07:14:16.674Z"
+    },
+    "b1ecf4ac8cf32371e3f06c6cd9b14fb02f8340ef0e053cc6b0a17a385d235d5c": {
+      "text": "OpenAI Skydive（<= 21 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。捕获时间 <6 毫秒，即时接管，零遥测，支持任何模型 + MCP。",
+      "at": "2026-12-26T07:14:17.851Z"
+    },
+    "69dc55d6c4067265daa9e83b631c9dd30b1e466c3dc46409a68e3fbefcf7dd9b": {
+      "text": "下一代开源框架，用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）",
+      "at": "2026-12-26T07:14:18.510Z"
+    },
+    "ce2c8035456ab21eb86f11aaa46fad356a6c7b9078f05722e3b1922387d88585": {
+      "text": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 $0。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。",
+      "at": "2026-12-26T07:14:19.368Z"
+    },
+    "0b55ac923bd4ed821914e3f834f3cc10d3448ebddb524fa13bae62419d702832": {
+      "text": "本次更新带来了内联聊天交接、更多自动化调度选项，以及在 GitHub Copilot for JetBrains 中启动远程会话的新方式。它还增加了 MCP 引导支持，并让您……",
+      "at": "2026-12-26T07:14:20.107Z"
     }
   },
-  "day": "2026-12-25",
-  "used": 58
+  "day": "2026-12-26",
+  "used": 744
 }
