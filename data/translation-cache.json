@@ -1752,8 +1752,16 @@
     "4a87b25645cf9217e6b83c112b76b93cf0ee78985af84c9a670e6648d35b1127": {
       "text": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
       "at": "2026-12-27T07:08:14.716Z"
+    },
+    "58ebcbdee4f7008d2b8b850bfc7cb9fc6d26a7bf5dc98ebf835d94dea951204d": {
+      "text": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理程序工具和 herdr 的 GUI 客户端",
+      "at": "2026-12-28T08:02:19.091Z"
+    },
+    "61daa3200cbd0dd1d1e4853b5cb3d83a3dcb4324a66249f570878df5068d4f11": {
+      "text": "OpenAI Skydive（<= 25 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。捕获时间 <6 毫秒，MCP 用于编码代理，即时接管，适用于任何模型。",
+      "at": "2026-12-28T08:02:20.305Z"
     }
   },
-  "day": "2026-12-27",
-  "used": 128
+  "day": "2026-12-28",
+  "used": 238
 }
