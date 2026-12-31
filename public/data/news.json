@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-30T07:52:37.580Z",
-  "lastAttemptAt": "2026-12-30T07:52:37.580Z",
+  "updatedAt": "2026-12-31T07:55:41.083Z",
+  "lastAttemptAt": "2026-12-31T07:55:41.083Z",
   "items": [
+    {
+      "id": "blog:https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "kind": "official",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": "GitHub Blog",
+      "sourceId": "blog",
+      "tag": "官方博客",
+      "titleZh": "幕后的编码代理、自动化和 Git：2026 年热门博客文章",
+      "descriptionZh": "重温GitHub博客读者在构建代理和自动化繁琐工作时所参考的故事。"
+    },
+    {
+      "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+      "kind": "release",
+      "title": "Node.js · 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+      "description": "Notable Changes [ 2b9bf689a1 ] - (SEMVER-MINOR) buffer : add rapidHash and sipHash variants (James M Snell) #68538 [ 32820282aa ] - (SEMVER-MINOR) doc : mark URLPattern stable (James M Snell) #68555 [ acd8569dad ] - (SEMVER-MINOR) lib : add File API support (Aviv Keller) #67277 [ 31285252fe ] - (SEM",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+      "publishedAt": "2026-12-30T13:59:28.000Z",
+      "source": "Node.js",
+      "sourceId": "node",
+      "tag": "版本发布",
+      "titleZh": "Node.js · 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
+      "translationKind": "category-summary"
+    },
     {
       "id": "blog:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
       "kind": "official",
@@ -42,6 +69,22 @@
       "descriptionZh": "此更新扩展了秘密扫描的检测范围："
     },
     {
+      "id": "projects:anomalyco/bloodshot",
+      "kind": "project",
+      "title": "anomalyco/bloodshot",
+      "repo": "anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "publishedAt": "2026-12-25T22:13:37Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 7947,
+      "language": "C",
+      "titleZh": "anomalyco/bloodshot",
+      "descriptionZh": "一部用鲜血写成的代码优先电影工作室"
+    },
+    {
       "id": "projects:fursonek/smooth",
       "kind": "project",
       "title": "fursonek/smooth",
@@ -52,7 +95,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12479,
+      "stars": 13602,
       "language": "Rust",
       "titleZh": "fursonek/smooth",
       "descriptionZh": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器"
@@ -81,7 +124,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8153,
+      "stars": 8368,
       "language": "Go",
       "titleZh": "yetone/alma",
       "descriptionZh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理程序工具和 herdr 的 GUI 客户端"
@@ -366,7 +409,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 26186,
+      "stars": 26493,
       "language": "未标注",
       "titleZh": "the-shop/mitnc",
       "descriptionZh": "MIT + 无采集许可（MITNC-1.1）：MIT 式宽松许可，不包括施加不对称 AI 研究限制或 VIP 门禁的受控群体"
@@ -436,7 +479,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 34424,
+      "stars": 34640,
       "language": "Rust",
       "titleZh": "anthropics/rattle",
       "descriptionZh": "暂无项目描述"
@@ -452,7 +495,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12383,
+      "stars": 12486,
       "language": "C",
       "titleZh": "jonathanmuller/NoModem",
       "descriptionZh": "5美元的ESP32-S3上的LTE：无调制解调器芯片，无SIM卡。Wi-Fi 无线电将成为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。"
@@ -495,7 +538,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8928,
+      "stars": 9140,
       "language": "JavaScript",
       "titleZh": "azakhary/humanoit",
       "descriptionZh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。"
@@ -528,22 +571,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:lymvista/DeskDive",
-      "kind": "project",
-      "title": "lymvista/DeskDive",
-      "repo": "lymvista/DeskDive",
-      "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
-      "url": "https://github.com/lymvista/DeskDive",
-      "publishedAt": "2026-12-15T09:45:49Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 7161,
-      "language": "Rust",
-      "titleZh": "lymvista/DeskDive",
-      "descriptionZh": "OpenAI Skydive（<= 25 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。捕获时间 <6 毫秒，MCP 用于编码代理，即时接管，适用于任何模型。"
-    },
-    {
       "id": "projects:walidboulanouar/freefall",
       "kind": "project",
       "title": "walidboulanouar/freefall",
@@ -554,7 +581,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 47266,
+      "stars": 47940,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
@@ -570,7 +597,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9803,
+      "stars": 10021,
       "language": "JavaScript",
       "titleZh": "saadkamal/opensky",
       "descriptionZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
@@ -600,7 +627,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 24917,
+      "stars": 29987,
       "language": "C",
       "titleZh": "anomalyco/blood",
       "descriptionZh": "一种快得离谱的语言，可用于构建任何东西。"
@@ -616,7 +643,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8371,
+      "stars": 8763,
       "language": "JavaScript",
       "titleZh": "ACE-Music/ACE-Music-V1-Flash",
       "descriptionZh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
@@ -636,19 +663,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "blog:https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "kind": "official",
-      "title": "Update on the May 2026 GitHub security incident",
-      "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "publishedAt": "2026-12-10T22:01:44.000Z",
-      "source": "GitHub Blog",
-      "sourceId": "blog",
-      "tag": "官方博客",
-      "titleZh": "2026年5月GitHub安全事件的最新情况",
-      "descriptionZh": "我们已完成对此事件的审查。在这篇文章中，我们将分享根本原因、影响以及我们将做出哪些改变。"
-    },
-    {
       "id": "projects:51bodila/all-uncensored-ai",
       "kind": "project",
       "title": "51bodila/all-uncensored-ai",
@@ -659,7 +673,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9719,
+      "stars": 9928,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
@@ -675,7 +689,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7854,
+      "stars": 8264,
       "language": "TypeScript",
       "titleZh": "future-agi/omega",
       "descriptionZh": "下一代开源框架，用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）"
@@ -705,7 +719,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 23643,
+      "stars": 24422,
       "language": "C++",
       "titleZh": "tiann/iDroid",
       "descriptionZh": "在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需Root，无需模拟。"
@@ -763,7 +777,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7290,
+      "stars": 7406,
       "language": "Rust",
       "titleZh": "sai2fast/zword",
       "descriptionZh": "专为AI代理构建的反向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。"
@@ -779,7 +793,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7812,
+      "stars": 8099,
       "language": "HTML",
       "titleZh": "doorlessai/explainer-video",
       "descriptionZh": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 $0。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。"
@@ -795,7 +809,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10036,
+      "stars": 10140,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -825,7 +839,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 42123,
+      "stars": 42775,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -841,7 +855,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 20190,
+      "stars": 20664,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Linux），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -857,7 +871,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8929,
+      "stars": 8990,
       "language": "C++",
       "titleZh": "mxhm11cr/WSM",
       "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases"
@@ -887,20 +901,6 @@
       "sourceId": "node",
       "tag": "版本发布",
       "titleZh": "Node.js · 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
-      "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
-      "translationKind": "category-summary"
-    },
-    {
-      "id": "node:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-      "kind": "release",
-      "title": "Node.js · 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-      "description": "Notable Changes [ 79db466ecc ] - doc : deprecate util.TextDecoder and util.TextEncoder (LiviaMedeiros) #67461 [ ba3e5c93a3 ] - (SEMVER-MINOR) http2 : add writeProcessing to compat response (Yuya Inoue) #67728 [ bdd02b128c ] - (SEMVER-MINOR) http2 : add missing setHeaders (jakecastelli) #67597 [ 0a67",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-      "publishedAt": "2026-11-26T10:29:06.000Z",
-      "source": "Node.js",
-      "sourceId": "node",
-      "tag": "版本发布",
-      "titleZh": "Node.js · 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
       "descriptionZh": "Node.js 版本动态。详细改动、修复和升级说明请查看原始发布记录。",
       "translationKind": "category-summary"
     },
@@ -1009,21 +1009,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-30T07:52:37.580Z"
+      "updatedAt": "2026-12-31T07:55:41.083Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-30T07:52:37.580Z"
+      "updatedAt": "2026-12-31T07:55:41.083Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-30T07:52:37.580Z",
+      "updatedAt": "2026-12-31T07:55:41.083Z",
       "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
@@ -1031,15 +1031,15 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-30T07:52:37.580Z",
-      "etag": "W/\"f39563d5b07fa11125e9c6ca5196d2e4\""
+      "updatedAt": "2026-12-31T07:55:41.083Z",
+      "etag": "W/\"5814799198035718bdfcac21fa695036\""
     },
     {
       "id": "vite",
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-30T07:52:37.580Z",
+      "updatedAt": "2026-12-31T07:55:41.083Z",
       "etag": "W/\"93741b2e5b40484ed676730697f94139\""
     },
     {
@@ -1047,19 +1047,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-30T07:52:37.580Z"
+      "updatedAt": "2026-12-31T07:55:41.083Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 2,
-    "translated": 2,
-    "cached": 58,
+    "requests": 3,
+    "translated": 3,
+    "cached": 57,
     "error": null,
-    "used": 258,
+    "used": 217,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-30T07:52:41.239Z"
+    "checkedAt": "2026-12-31T07:55:45.386Z"
   },
   "automation": {
     "enabled": true,
