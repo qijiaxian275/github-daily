@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T07:55:41.083Z",
-  "lastAttemptAt": "2026-12-31T07:55:41.083Z",
+  "updatedAt": "2027-01-01T08:11:22.395Z",
+  "lastAttemptAt": "2027-01-01T08:11:22.395Z",
   "items": [
     {
       "id": "blog:https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
@@ -79,7 +79,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 7947,
+      "stars": 8609,
       "language": "C",
       "titleZh": "anomalyco/bloodshot",
       "descriptionZh": "一部用鲜血写成的代码优先电影工作室"
@@ -95,7 +95,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 13602,
+      "stars": 14428,
       "language": "Rust",
       "titleZh": "fursonek/smooth",
       "descriptionZh": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器"
@@ -124,7 +124,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8368,
+      "stars": 8518,
       "language": "Go",
       "titleZh": "yetone/alma",
       "descriptionZh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理程序工具和 herdr 的 GUI 客户端"
@@ -409,7 +409,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 26493,
+      "stars": 26705,
       "language": "未标注",
       "titleZh": "the-shop/mitnc",
       "descriptionZh": "MIT + 无采集许可（MITNC-1.1）：MIT 式宽松许可，不包括施加不对称 AI 研究限制或 VIP 门禁的受控群体"
@@ -479,7 +479,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 34640,
+      "stars": 34771,
       "language": "Rust",
       "titleZh": "anthropics/rattle",
       "descriptionZh": "暂无项目描述"
@@ -495,7 +495,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 12486,
+      "stars": 12549,
       "language": "C",
       "titleZh": "jonathanmuller/NoModem",
       "descriptionZh": "5美元的ESP32-S3上的LTE：无调制解调器芯片，无SIM卡。Wi-Fi 无线电将成为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。"
@@ -538,7 +538,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9140,
+      "stars": 9327,
       "language": "JavaScript",
       "titleZh": "azakhary/humanoit",
       "descriptionZh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。"
@@ -571,6 +571,22 @@
       "translationKind": "category-summary"
     },
     {
+      "id": "projects:lymvista/DeskDive",
+      "kind": "project",
+      "title": "lymvista/DeskDive",
+      "repo": "lymvista/DeskDive",
+      "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+      "url": "https://github.com/lymvista/DeskDive",
+      "publishedAt": "2026-12-15T09:45:49Z",
+      "source": "GitHub 近期新项目",
+      "sourceId": "projects",
+      "tag": "近 30 天创建",
+      "stars": 7499,
+      "language": "Rust",
+      "titleZh": "lymvista/DeskDive",
+      "descriptionZh": "OpenAI Skydive（<= 25 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。捕获时间 <6 毫秒，MCP 用于编码代理，即时接管，适用于任何模型。"
+    },
+    {
       "id": "projects:walidboulanouar/freefall",
       "kind": "project",
       "title": "walidboulanouar/freefall",
@@ -581,7 +597,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 47940,
+      "stars": 48416,
       "language": "Python",
       "titleZh": "walidboulanouar/freefall",
       "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
@@ -597,7 +613,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10021,
+      "stars": 10183,
       "language": "JavaScript",
       "titleZh": "saadkamal/opensky",
       "descriptionZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。"
@@ -627,7 +643,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 29987,
+      "stars": 33266,
       "language": "C",
       "titleZh": "anomalyco/blood",
       "descriptionZh": "一种快得离谱的语言，可用于构建任何东西。"
@@ -643,7 +659,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8763,
+      "stars": 9017,
       "language": "JavaScript",
       "titleZh": "ACE-Music/ACE-Music-V1-Flash",
       "descriptionZh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。"
@@ -673,7 +689,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 9928,
+      "stars": 10016,
       "language": "Python",
       "titleZh": "51bodila/all-uncensored-ai",
       "descriptionZh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。"
@@ -689,7 +705,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8264,
+      "stars": 8471,
       "language": "TypeScript",
       "titleZh": "future-agi/omega",
       "descriptionZh": "下一代开源框架，用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）"
@@ -719,7 +735,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 24422,
+      "stars": 25110,
       "language": "C++",
       "titleZh": "tiann/iDroid",
       "descriptionZh": "在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需Root，无需模拟。"
@@ -767,22 +783,6 @@
       "translationKind": "category-summary"
     },
     {
-      "id": "projects:sai2fast/zword",
-      "kind": "project",
-      "title": "sai2fast/zword",
-      "repo": "sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "url": "https://github.com/sai2fast/zword",
-      "publishedAt": "2026-12-07T06:58:03Z",
-      "source": "GitHub 近期新项目",
-      "sourceId": "projects",
-      "tag": "近 30 天创建",
-      "stars": 7406,
-      "language": "Rust",
-      "titleZh": "sai2fast/zword",
-      "descriptionZh": "专为AI代理构建的反向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。"
-    },
-    {
       "id": "projects:doorlessai/explainer-video",
       "kind": "project",
       "title": "doorlessai/explainer-video",
@@ -793,7 +793,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8099,
+      "stars": 8360,
       "language": "HTML",
       "titleZh": "doorlessai/explainer-video",
       "descriptionZh": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 $0。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。"
@@ -809,7 +809,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 10140,
+      "stars": 10234,
       "language": "JavaScript",
       "titleZh": "HKUDS/Game-Anything",
       "descriptionZh": "Game-Anything：玩游戏。学知识"
@@ -839,7 +839,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 42775,
+      "stars": 43255,
       "language": "Rust",
       "titleZh": "wrong-nebula/sculta",
       "descriptionZh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器"
@@ -855,7 +855,7 @@
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 20664,
+      "stars": 20954,
       "language": "C",
       "titleZh": "LewisOrton/tailremote",
       "descriptionZh": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Linux），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。"
@@ -865,16 +865,15 @@
       "kind": "project",
       "title": "mxhm11cr/WSM",
       "repo": "mxhm11cr/WSM",
-      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "url": "https://github.com/mxhm11cr/WSM",
       "publishedAt": "2026-12-02T08:36:55Z",
       "source": "GitHub 近期新项目",
       "sourceId": "projects",
       "tag": "近 30 天创建",
-      "stars": 8990,
+      "stars": 9055,
       "language": "C++",
-      "titleZh": "mxhm11cr/WSM",
-      "descriptionZh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases"
+      "titleZh": "mxhm11cr/WSM"
     },
     {
       "id": "node:https://github.com/nodejs/node/releases/tag/v24.23.0",
@@ -1009,21 +1008,21 @@
       "label": "GitHub Blog",
       "url": "https://github.blog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-31T07:55:41.083Z"
+      "updatedAt": "2027-01-01T08:11:22.395Z"
     },
     {
       "id": "changelog",
       "label": "GitHub Changelog",
       "url": "https://github.blog/changelog/feed/",
       "status": "ok",
-      "updatedAt": "2026-12-31T07:55:41.083Z"
+      "updatedAt": "2027-01-01T08:11:22.395Z"
     },
     {
       "id": "cli",
       "label": "GitHub CLI",
       "url": "https://github.com/cli/cli/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-31T07:55:41.083Z",
+      "updatedAt": "2027-01-01T08:11:22.395Z",
       "etag": "W/\"df04ec7fc7ee2d8d0d9a81698723f1ae\""
     },
     {
@@ -1031,7 +1030,7 @@
       "label": "Node.js",
       "url": "https://github.com/nodejs/node/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-31T07:55:41.083Z",
+      "updatedAt": "2027-01-01T08:11:22.395Z",
       "etag": "W/\"5814799198035718bdfcac21fa695036\""
     },
     {
@@ -1039,7 +1038,7 @@
       "label": "Vite",
       "url": "https://github.com/vitejs/vite/releases.atom",
       "status": "ok",
-      "updatedAt": "2026-12-31T07:55:41.083Z",
+      "updatedAt": "2027-01-01T08:11:22.395Z",
       "etag": "W/\"93741b2e5b40484ed676730697f94139\""
     },
     {
@@ -1047,19 +1046,19 @@
       "label": "GitHub 近期新项目",
       "url": "https://api.github.com/search/repositories",
       "status": "ok",
-      "updatedAt": "2026-12-31T07:55:41.083Z"
+      "updatedAt": "2027-01-01T08:11:22.395Z"
     }
   ],
   "successfulSources": 6,
   "translation": {
     "provider": "MyMemory",
-    "requests": 3,
-    "translated": 3,
-    "cached": 57,
-    "error": null,
-    "used": 217,
+    "requests": 1,
+    "translated": 0,
+    "cached": 59,
+    "error": "翻译服务 HTTP 429",
+    "used": 255,
     "dailyBudget": 4000,
-    "checkedAt": "2026-12-31T07:55:45.386Z"
+    "checkedAt": "2027-01-01T08:11:24.240Z"
   },
   "automation": {
     "enabled": true,
